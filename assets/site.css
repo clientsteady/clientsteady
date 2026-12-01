@@ -82,3 +82,54 @@ footer :focus-visible,#process :focus-visible,.demo-hero :focus-visible,.post :f
 .sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 #inquiry-status{margin:.5rem 0;padding:.55rem .75rem;border-left:3px solid var(--gold);background:#fffdf7}
 button:disabled{cursor:wait;opacity:.72}
+
+
+/* Alternative: contemporary luxury hospitality editorial */
+:root{--pine:#242722;--deep:#171a17;--ink:#252822;--muted:#595d54;--linen:#f8f7f3;--sand:#eae7df;--gold:#85643b;--line:#d5d2c9;--gutter:max(6vw,calc((100vw - 1320px)/2));font:16px/1.65 system-ui,sans-serif}
+header{padding-block:24px;background:var(--linen)}
+.brand{font-family:system-ui,sans-serif;font-size:24px;font-weight:650;letter-spacing:-.065em}
+header nav{gap:8px 28px;font-size:13px}
+header nav>a:last-child{border:1px solid var(--ink);padding-inline:20px}
+main>section{padding-block:clamp(64px,8vw,120px)}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+h1{font-size:clamp(48px,7.2vw,108px);letter-spacing:-.065em;line-height:.99}
+h2{font-size:clamp(36px,4.8vw,70px);line-height:1.05}
+.eyebrow{font-size:11px;letter-spacing:.2em}
+.hero{position:relative;display:grid;grid-template-columns:1fr;min-height:clamp(650px,78vh,900px);isolation:isolate;align-items:end;color:#fffdf7;background:#252822;padding-top:100px;padding-bottom:clamp(55px,8vw,110px)}
+.hero .art{position:absolute;inset:0;z-index:-2}
+.hero .art img{width:100%;height:100%;object-fit:cover;aspect-ratio:auto;border-radius:0}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,19,16,.94),rgba(15,19,16,.68) 48%,rgba(15,19,16,.12) 100%),linear-gradient(0deg,rgba(15,19,16,.65),transparent 70%)}
+.hero .art figcaption{position:absolute;bottom:12px;right:var(--gutter);color:#fffdf7;font-size:10px}
+.hero-copy{max-width:790px}
+.hero .lede{color:#f0ede4;max-width:52ch}
+.hero .eyebrow{color:#e6cba0}
+.hero .button{background:#f5f0e6;color:#242722}
+.hero .button.secondary{background:transparent;border-color:#f5f0e6;color:#fff}
+.hero .button:hover{background:#e5d8bf;color:#242722}
+.button,.btn{font-size:13px;letter-spacing:.025em;padding:14px 23px;min-height:50px}
+.button:hover,.btn:hover{background:#484d42}
+.light{background:#fffefa}
+.cards,.portfolio .grid{gap:24px}
+.card,.cards>article{background:transparent;border:0;border-top:1px solid var(--line);padding:28px 12px 28px 0}
+#process{background:#20241f}
+#process article{border:0;border-top:1px solid #777c70;padding:28px 12px 0 0}
+#work{background:#eae7df}
+#work .art img{aspect-ratio:5/4;border-radius:0}
+#pricing .cards{gap:0;border:1px solid var(--line);margin-top:40px}
+#pricing .cards .card{padding:clamp(22px,3vw,42px);border:0;border-right:1px solid var(--line)}
+#pricing .cards .card:last-child{border-right:0}
+#pricing .cards .featured{background:#242722;color:#fffdf7}
+#pricing .featured .eyebrow{color:#e6cba0}
+#pricing .featured .button{background:#f5f0e6;color:#242722}
+#pricing .price{font-family:Georgia,serif;font-weight:400;font-size:clamp(40px,5vw,65px)}
+#pricing .card ul{font-size:15px}
+#pricing>article.card{padding:32px;background:#eae7df;border:0}
+#audit{background:#eae7df}
+input,textarea{background:#f8f7f3;border-color:#9c9d91;border-radius:0}
+footer{padding-block:50px}
+.portfolio .post{min-height:340px}
+.portfolio .metrics .card{border-top:1px solid var(--line)}
+.demo-hero{min-height:clamp(580px,78vh,880px)}
+.hero :focus-visible,#pricing .featured :focus-visible{outline-color:#ffce89}
+@media(max-width:880px){header nav{gap:6px 14px}#pricing .cards .card{padding:22px 16px}.hero{min-height:650px}.hero h1{font-size:clamp(48px,8vw,80px)}}
+@media(max-width:660px){header{padding-block:18px}header nav{margin-top:10px;gap:0 14px}header nav>a:last-child{padding-inline:10px}.hero{min-height:670px;padding-top:70px;padding-bottom:70px}.hero:before{background:linear-gradient(0deg,rgba(15,19,16,.96),rgba(15,19,16,.75) 55%,rgba(15,19,16,.18))}.hero .art img{object-position:58% center}.hero h1{font-size:clamp(48px,12vw,72px)}.hero .art figcaption{font-size:9px}#pricing .cards .card{border-right:0;border-bottom:1px solid var(--line);padding:28px}.portfolio .post{min-height:260px}}
