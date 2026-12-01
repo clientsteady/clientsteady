@@ -1,0 +1,34 @@
+{
+  "demo": true,
+  "theme": "rustic",
+  "name": "Timberline Retreat",
+  "headline": "A quieter kind of escape.",
+  "location": "Mountain concept",
+  "description": "Fictional design concept demonstrating a private vacation residence. Photos illustrate design direction, not an actual rental.",
+  "photos": [
+    {
+      "src": "../assets/lakeside-retreat.webp",
+      "alt": "Illustrative lakeside residence"
+    },
+    {
+      "src": "https://images.pexels.com/photos/8082312/pexels-photo-8082312.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "alt": "Illustrative living space"
+    }
+  ],
+  "stats": {
+    "Guests": 8,
+    "Bedrooms": 4,
+    "Bathrooms": 3
+  },
+  "amenities": [
+    "Kitchen",
+    "Wi-Fi",
+    "Outdoor seating",
+    "Parking"
+  ],
+  "reviews": [],
+  "booking": "",
+  "tour": "",
+  "privacy": "",
+  "ga4": ""
+}
