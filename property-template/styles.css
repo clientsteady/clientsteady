@@ -67,6 +67,7 @@ figcaption {display: flex; flex-wrap: wrap; justify-content: space-between; gap:
 #consent button {min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); background: var(--wash); color: var(--ink)}
 #consent-status:empty,#error:empty {display: none}
 @media (max-width: 700px) {
+  body[data-theme="coastal"] {--crop: 84% 55%}
   .preview {gap: 0 15px}
   .preview nav {gap: 12px}
   .header {align-items: flex-start; flex-direction: column; padding-block: 10px 5px}
