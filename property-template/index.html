@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Explore three fictional vacation rental website concepts from ClientSteady.">
+  <meta property="og:title" content="Vacation rental website designs | ClientSteady">
+  <meta property="og:description" content="Explore three fictional vacation rental website concepts from ClientSteady.">
+  <meta property="og:type" content="website">
+  <meta name="referrer" content="strict-origin">
+  <title>Vacation rental website designs | ClientSteady</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="site.js"></script>
+</head>
+<body data-theme="lake">
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="preview" aria-label="Theme previews">
+    <span id="notice">Fictional property preview · No reservations</span>
+    <nav aria-label="Choose a theme">
+      <a href="?theme=lake">Lake</a><a href="?theme=rustic">Rustic</a><a href="?theme=coastal">Coastal</a>
+    </nav>
+  </aside>
+  <header class="wrap header">
+    <a id="brand" href="#main">Property preview</a>
+    <nav aria-label="Property navigation">
+      <a href="#residence">The stay</a><a href="#gallery">Gallery</a><a href="#amenities">Amenities</a><a href="#booking">Booking</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <noscript><p class="wrap">Enable JavaScript to explore this property website preview.</p></noscript>
+    <p id="error" class="wrap" role="alert"></p>
+    <div id="property" hidden>
+      <section class="hero" aria-labelledby="headline">
+        <img id="hero" alt="" fetchpriority="high" decoding="async">
+        <div class="wrap hero-copy">
+          <p class="eyebrow" id="location"></p>
+          <h1 id="headline"></h1>
+          <a class="cta hero-cta" href="#residence">Explore the stay <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+      <section class="wrap stay" id="residence" aria-labelledby="name">
+        <div><p class="eyebrow">The residence</p><h2 id="name"></h2></div>
+        <div><p id="description" class="intro"></p><dl id="stats" class="stats"></dl></div>
+      </section>
+      <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+        <div class="wrap">
+          <div class="gallery-heading"><div><p class="eyebrow">Photo gallery</p><h2 id="gallery-title"></h2></div>
+            <div class="controls" aria-label="Gallery controls">
+              <button id="prev" type="button" aria-label="Previous photo">←</button>
+              <button id="next" type="button" aria-label="Next photo">→</button>
+            </div>
+          </div>
+          <figure>
+            <img id="photo" alt="" loading="lazy" decoding="async">
+            <figcaption><span id="caption" aria-live="polite" aria-atomic="true"></span><span id="photo-credit">Illustrative photography</span></figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap stay" id="amenities" aria-labelledby="amenities-title">
+        <div><p class="eyebrow">Amenities</p><h2 id="amenities-title">Make yourself at home.</h2></div>
+        <ul id="features"></ul>
+      </section>
+      <section class="wrap stay" id="reviews" hidden><h2>Guest experiences</h2><div id="quotes"></div></section>
+      <section class="wrap stay" id="tour" hidden><h2>Virtual tour</h2><a id="tourlink" target="_blank" rel="noopener noreferrer">Open virtual tour (new tab)</a></section>
+      <section class="booking" id="booking" aria-labelledby="booking-title">
+        <div class="wrap booking-inner">
+          <div><p class="eyebrow">Reservations</p><h2 id="booking-title">Plan your stay.</h2></div>
+          <div><p id="bookingnote">This is a fictional property. Reservations are disabled.</p><a id="bookinglink" class="cta hero-cta" hidden>Check availability on Vrbo</a></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap footer">
+      <span id="footername"></span>
+      <a id="privacy" hidden>Privacy</a>
+      <a id="byline" href="/">A ClientSteady demonstration</a>
+      <div id="consent" hidden>
+        <button id="consent-toggle" type="button" aria-controls="analytics-options" aria-expanded="false">Analytics preferences</button>
+        <div id="analytics-options" hidden>
+          <p>Allow optional Google Analytics to help understand how this website is used?</p>
+          <button id="allow" type="button">Allow analytics</button>
+          <button id="decline" type="button">Decline analytics</button>
+        </div>
+        <p id="consent-status" role="status"></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
