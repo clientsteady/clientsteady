@@ -2,33 +2,56 @@
   "demo": true,
   "theme": "lake",
   "name": "Stillwater Retreat",
-  "headline": "Somewhere beyond the ordinary.",
-  "location": "Lakeside concept",
-  "description": "Fictional design concept demonstrating a private vacation residence. Photos illustrate design direction, not an actual rental.",
-  "photos": [
-    {
-      "src": "../assets/lakeside-retreat.webp",
-      "alt": "Illustrative lakeside residence"
-    },
-    {
-      "src": "https://images.pexels.com/photos/8082312/pexels-photo-8082312.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "alt": "Illustrative living space"
-    }
-  ],
+  "headline": "Stay a little longer.",
+  "location": "On the lake",
+  "gallery": "Life at the water’s edge.",
+  "description": "Ease into the morning on the deck, take a kayak out before the wind picks up, and come back to dinner overlooking the water. Stillwater is designed around time together and room to slow down.",
   "stats": {
-    "Guests": 8,
+    "Guests": 10,
     "Bedrooms": 4,
     "Bathrooms": 3
   },
   "amenities": [
-    "Kitchen",
-    "Wi-Fi",
-    "Outdoor seating",
-    "Parking"
+    "Private dock",
+    "Two kayaks",
+    "Lake-view deck",
+    "Full kitchen",
+    "Outdoor fire pit",
+    "Wi-Fi"
+  ],
+  "photos": [
+    {
+      "src": "../assets/lakeside-retreat.webp",
+      "small": "../assets/lakeside-retreat-small.webp",
+      "smallWidth": 820,
+      "width": 1600,
+      "height": 1061,
+      "alt": "A timber cabin overlooking a mountain lake",
+      "caption": "The lakeside cabin"
+    },
+    {
+      "src": "images/lake-dock.webp",
+      "small": "images/lake-dock-small.webp",
+      "smallWidth": 667,
+      "width": 1200,
+      "height": 1800,
+      "alt": "A wooden dock above a forest lake",
+      "caption": "The dock"
+    },
+    {
+      "src": "images/lake-mist.webp",
+      "small": "images/lake-mist-small.webp",
+      "smallWidth": 720,
+      "width": 1280,
+      "height": 853,
+      "alt": "Morning mist floating above a quiet lake",
+      "caption": "Morning on the water"
+    }
   ],
   "reviews": [],
   "booking": "",
   "tour": "",
   "privacy": "",
+  "productionHost": "",
   "ga4": ""
 }
