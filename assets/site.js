@@ -64,12 +64,12 @@
     panel.setAttribute('aria-labelledby', 'analytics-consent-title');
     panel.innerHTML = `
       <div>
-        <h2 id="analytics-consent-title" tabindex="-1">Optional analytics</h2>
-        <p>Allow Google Analytics to help us understand how people use ClientSteady.</p>
+        <h2 id="analytics-consent-title" tabindex="-1">We use cookies</h2>
+        <p>We use Google Analytics cookies to understand how visitors use ClientSteady and improve our website. You can accept or reject optional cookies. Change your choice anytime in Analytics preferences.</p>
       </div>
       <div class="analytics-consent-actions">
-        <button type="button" data-consent-choice="allow">Accept</button>
-        <button type="button" data-consent-choice="decline">Decline</button>
+        <button type="button" data-consent-choice="allow">Accept all</button>
+        <button type="button" data-consent-choice="decline">Reject optional</button>
         <a href="/rental-privacy.html">Privacy Policy</a>
       </div>`;
     const status = document.createElement('p');
