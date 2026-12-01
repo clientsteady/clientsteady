@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <script src="assets/site.js" defer>
 </script>
-</head>
+<style>body{background:#f8f5ef;color:#24231f}header{background:#f8f5ef;padding:24px 6%;}h1,h2,h3,.brand{font-family:Georgia,serif;font-weight:400;letter-spacing:-.035em}h1{font-size:clamp(48px,6vw,92px);line-height:1.04}h2{font-size:clamp(32px,4vw,56px)}.button,.btn{background:#92703d;color:white;border:1px solid #92703d;border-radius:0}.hero,.demo-hero{position:relative;display:flex;align-items:center;min-height: min(720px,78vh);padding:70px 7%;isolation:isolate;overflow:hidden;color:white;background:#24231f}.hero .art,.demo-hero>img{position:absolute;inset:0;width:100%;height:100%;margin:0;z-index:-2}.hero .art img,.demo-hero>img{width:100%;height:100%;object-fit:cover;border-radius:0}.hero:before,.demo-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#111b,#1112);z-index:-1}.hero-copy,.demo-hero>div{position:relative;max-width:680px;background:transparent;color:white;padding:0}.hero .art figcaption{display:none}.hero p,.demo-hero p{color:white}.demo-hero{justify-content:center;text-align:center}.demo-hero:before{background:#1115}.card{border-radius:0;box-shadow:none}.sand{background:#eae4d9}.featured{background:#24231f;color:white}main>section:not(.hero):not(.demo-hero){padding-block:clamp(48px,7vw,100px)}#book input,#book select{padding:12px;border:1px solid #aaa;background:white}#book form{display:grid;gap:15px;max-width:650px}@media(max-width:660px){.hero,.demo-hero{min-height:520px}.hero-copy{max-width:100%}}</style></head>
 <body data-page-event="view_demo_property">
 <a class="skip" href="#main">Skip to content</a>
 <div class="notice">Fictional property website demonstration by ClientSteady · No actual rental is offered.</div>
@@ -23,9 +23,9 @@
 </header>
 <main id="main" tabindex="-1">
 <section class="demo-hero">
-<img src="assets/lakeside-retreat.webp" alt="Wooden cabin overlooking a mountain lake" width="1600" height="1061" srcset="assets/lakeside-retreat-small.webp 820w, assets/lakeside-retreat.webp 1600w" sizes="100vw" fetchpriority="high">
+<img src="https://images.pexels.com/photos/31817157/pexels-photo-31817157.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Contemporary luxury villa at sunset" onerror="this.onerror=null;this.src='assets/lakeside-retreat.webp'" fetchpriority="high">
 <div>
-<h1>Stay a little longer.</h1>
+<h1>The art of getting away.</h1>
 <p>A slower pace, a quieter shore, a place to reconnect.</p>
 <a class="btn" href="#book">Explore booking</a>
 </div>
@@ -42,11 +42,11 @@
 <p>Imagine mornings with coffee overlooking the water, afternoons exploring the shoreline and evenings sharing stories with family and friends.</p>
 <p>Example amenities: a spacious kitchen, outdoor gathering areas and comfortable bedrooms. All details are fictional and illustrate a potential client website.</p>
 </div>
-<img loading="lazy" src="assets/forest-cabin.webp" width="1600" height="1066" alt="A forest cabin beside calm water">
+<img src="https://images.pexels.com/photos/8082312/pexels-photo-8082312.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Illustrative luxury interior" onerror="this.onerror=null;this.src='assets/forest-cabin.webp'">
 </div>
 </section>
 <section id="explore" class="grid sand">
-<img loading="lazy" src="assets/quiet-shore.webp" width="1600" height="900" alt="Trees and a cabin reflected in a misty lake">
+<img src="https://images.pexels.com/photos/28586227/pexels-photo-28586227.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Illustrative pool terrace" onerror="this.onerror=null;this.src='assets/quiet-shore.webp'">
 <div>
 <h2>Make the most of your escape.</h2>
 <p>Explore the outdoors, discover local dining and enjoy time away. A real property website would include verified destination recommendations and practical arrival information.</p>
@@ -55,10 +55,67 @@
 <section id="book">
 <h2>Your next escape starts here.</h2>
 <p>On a live property website, this button opens the owner's authorized Vrbo or other booking listing, where guests confirm dates, prices and reservations.</p>
-<button class="btn" type="button" data-demo-handoff data-event="demo_booking_handoff" aria-controls="booking-status" aria-expanded="false">Preview booking handoff</button>
-<p id="booking-status" hidden>This is a fictional property. No reservation is available.</p>
-<span role="status" class="sr-only" data-demo-status>
-</span>
+<form id="demo-reservation"><label>Arrival <input type="date" id="arrival" required min="2027-01-01" max="2027-12-30"></label><label>Departure <input type="date" id="departure" required min="2027-01-03" max="2028-01-01"></label><label>Guests <select id="guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label><button class="btn" type="submit">Check availability and rates</button><output id="quote" aria-live="polite"></output><button type="button" class="btn" id="confirm" hidden>Simulate reservation</button></form><p>Demo calendar: $695 weekdays, $895 Friday and Saturday. Nights on the 5th, 6th, 15th, 16th and 23rd of each month are unavailable. No real reservations or payments.</p><script>const f=document.getElementById('demo-reservation'),q=document.getElementById('quote'),b=document.getElementById('confirm');f.oninput=()=>{b.hidden=true;q.textContent=''};f.onsubmit=e=>{e.preventDefault();b.hidden=true;let a=new Date(document.getElementById('arrival').value+'T12:00Z'),d=new Date(document.getElementById('departure').value+'T12:00Z'),n=(d-a)/86400000,s=0;if(!Number.isFinite(n)||n<2||n>30){q.textContent='Choose 2–30 nights.';return}while(a<d){if([5,6,15,16,23].includes(a.getUTCDate())){q.textContent='Selected stay includes unavailable nights.';return}s+=[5,6].includes(a.getUTCDay())?895:695;a.setUTCDate(a.getUTCDate()+1)}q.textContent=n+' nights: 
+</section>
+</main>
+<footer>
+<strong>Stillwater Retreat · Demonstration</strong>
+<p>Stock images illustrate a destination mood, not one actual rental.</p>
+<a href="index.html">Built by ClientSteady</a> · <a href="marketing-examples.html">Marketing examples</a>
+<div class="consent" data-analytics-settings hidden>
+<button type="button" data-analytics-toggle aria-controls="analytics-choices" aria-expanded="false">Analytics preferences</button>
+<div id="analytics-choices" data-analytics-choices>
+<p>Allow optional Google Analytics to help us understand how the site is used?</p>
+<button type="button" data-choice="allow">Allow analytics</button>
+<button type="button" data-choice="decline">Decline</button>
+</div>
+<p role="status">
+</p>
+</div>
+</footer>
+</body>
+</html>
++s+' + $250 cleaning + 
+</section>
+</main>
+<footer>
+<strong>Stillwater Retreat · Demonstration</strong>
+<p>Stock images illustrate a destination mood, not one actual rental.</p>
+<a href="index.html">Built by ClientSteady</a> · <a href="marketing-examples.html">Marketing examples</a>
+<div class="consent" data-analytics-settings hidden>
+<button type="button" data-analytics-toggle aria-controls="analytics-choices" aria-expanded="false">Analytics preferences</button>
+<div id="analytics-choices" data-analytics-choices>
+<p>Allow optional Google Analytics to help us understand how the site is used?</p>
+<button type="button" data-choice="allow">Allow analytics</button>
+<button type="button" data-choice="decline">Decline</button>
+</div>
+<p role="status">
+</p>
+</div>
+</footer>
+</body>
+</html>
++Math.round((s+250)*.1)+' illustrative tax. Total: 
+</section>
+</main>
+<footer>
+<strong>Stillwater Retreat · Demonstration</strong>
+<p>Stock images illustrate a destination mood, not one actual rental.</p>
+<a href="index.html">Built by ClientSteady</a> · <a href="marketing-examples.html">Marketing examples</a>
+<div class="consent" data-analytics-settings hidden>
+<button type="button" data-analytics-toggle aria-controls="analytics-choices" aria-expanded="false">Analytics preferences</button>
+<div id="analytics-choices" data-analytics-choices>
+<p>Allow optional Google Analytics to help us understand how the site is used?</p>
+<button type="button" data-choice="allow">Allow analytics</button>
+<button type="button" data-choice="decline">Decline</button>
+</div>
+<p role="status">
+</p>
+</div>
+</footer>
+</body>
+</html>
++Math.round((s+250)*1.1);b.hidden=false};b.onclick=()=>{q.textContent='Demo confirmation STILLWATER-EXAMPLE. No booking or payment made.';b.hidden=true};</script>
 </section>
 </main>
 <footer>
