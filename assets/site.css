@@ -74,9 +74,17 @@ footer :focus-visible,#process :focus-visible,.demo-hero :focus-visible,.post :f
 .legal{max-width:850px;margin:auto;padding:clamp(32px,7vw,84px) 5.5vw}
 .legal h1{font-size:clamp(42px,7vw,76px)}
 .legal h2{font-size:clamp(24px,4vw,36px);margin-top:1.1em}
-.consent{margin-top:14px;border:1px solid #72877b;padding:12px;max-width:48rem}
-.consent button{background:var(--linen);color:var(--pine);padding:7px 14px;border:0;font-weight:650;cursor:pointer}
-.consent p{margin:0 0 8px}
+.analytics-preferences{display:inline-block;margin-top:10px;padding:6px 0;border:0;background:none;color:inherit;font-size:.875rem;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.analytics-consent[hidden],.analytics-preferences[hidden]{display:none}
+.analytics-consent{position:fixed;z-index:100;inset-inline:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px 28px;padding:16px var(--gutter) calc(16px + env(safe-area-inset-bottom,0px));max-height:70vh;overflow:auto;background:var(--deep);color:var(--linen);border-top:1px solid #72877b;box-shadow:0 -6px 24px #112c2433}
+.analytics-consent h2{font-size:1.35rem;margin-bottom:4px}
+.analytics-consent p{font-size:.95rem;margin:0}
+.analytics-consent-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
+.analytics-consent-actions button,.analytics-consent-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 13px;color:inherit;font-size:.9rem}
+.analytics-consent-actions button{border:1px solid var(--linen);background:transparent;border-radius:4px;font-weight:650;cursor:pointer}
+.analytics-consent :focus-visible{outline:2px solid #ffce89;outline-offset:3px}
+.analytics-consent-status{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:720px){.analytics-consent{flex-direction:column;align-items:flex-start;gap:8px}.analytics-consent-actions a{padding-inline:0}}
 @media(max-width:880px){header{align-items:flex-start}.hero,.split,.grid{gap:25px}.cards,.portfolio .grid{gap:12px}.card,.cards>article{padding:17px}.hero h1{font-size:clamp(40px,7.3vw,67px)}}
 @media(max-width:660px){header{display:block}header nav{gap:0 16px}.hero,.split,.grid,.cards,.portfolio .grid{grid-template-columns:minmax(0,1fr)}.hero .art{margin-top:8px}.portfolio .post{min-height:230px}.demo-hero h1{max-width:10ch}.demo-hero img{object-position:48% center}}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
