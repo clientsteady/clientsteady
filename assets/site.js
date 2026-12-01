@@ -2,14 +2,27 @@
   const production = ['clientsteady.com', 'www.clientsteady.com'].includes(location.hostname);
   const id = 'G-48BKH9YFZB';
   const key = 'clientsteady-analytics';
-  const controls = document.querySelector('[data-analytics-settings]');
+  const toggle = document.querySelector('[data-analytics-toggle]');
+  const disableKey = 'ga-disable-' + id;
   let analytics = false;
-  function preference(value) {
+  let choice = readPreference();
+
+  function readPreference() {
     try {
-      if (value) localStorage.setItem(key, value);
-      else return localStorage.getItem(key);
+      const value = localStorage.getItem(key);
+      return value === 'allow' || value === 'decline' ? value : null;
     } catch {
       return null;
+    }
+  }
+
+  function savePreference(value) {
+    try {
+      localStorage.setItem(key, value);
+      return true;
+    } catch {
+      // The choice still applies to this page when storage is unavailable.
+      return false;
     }
   }
 
@@ -37,31 +50,88 @@
     if (analytics && !window['ga-disable-' + id]) window.gtag('event', name);
   }
 
-  if (controls && production) {
-    const saved = preference();
-    const choices = controls.querySelector('[data-analytics-choices]');
-    const toggle = controls.querySelector('[data-analytics-toggle]');
-    const status = controls.querySelector('[role="status"]');
-    controls.hidden = false;
-    choices.hidden = Boolean(saved);
-    toggle.setAttribute('aria-expanded', String(!saved));
-    if (saved === 'allow') startAnalytics();
+  function applyPreference() {
+    window[disableKey] = choice !== 'allow' || !production;
+    if (!window[disableKey]) startAnalytics();
+  }
+
+  applyPreference();
+
+  if (toggle) {
+    const panel = document.createElement('section');
+    panel.id = 'analytics-consent';
+    panel.className = 'analytics-consent';
+    panel.setAttribute('aria-labelledby', 'analytics-consent-title');
+    panel.innerHTML = `
+      <div>
+        <h2 id="analytics-consent-title" tabindex="-1">Optional analytics</h2>
+        <p>Allow Google Analytics to help us understand how people use ClientSteady.</p>
+      </div>
+      <div class="analytics-consent-actions">
+        <button type="button" data-consent-choice="allow">Accept</button>
+        <button type="button" data-consent-choice="decline">Decline</button>
+        <a href="/rental-privacy.html">Privacy Policy</a>
+      </div>`;
+    const status = document.createElement('p');
+    status.className = 'analytics-consent-status';
+    status.setAttribute('role', 'status');
+    document.body.prepend(panel, status);
+    toggle.hidden = false;
+
+    function showPanel(open) {
+      panel.hidden = !open;
+      toggle.setAttribute('aria-expanded', String(open));
+    }
+
+    showPanel(choice === null);
 
     toggle.addEventListener('click', () => {
-      choices.hidden = !choices.hidden;
-      toggle.setAttribute('aria-expanded', String(!choices.hidden));
+      if (!panel.hidden) {
+        showPanel(false);
+        return;
+      }
+      showPanel(true);
+      panel.querySelector('h2').focus({ preventScroll: true });
     });
-    controls.querySelectorAll('[data-choice]').forEach(button => {
-      button.addEventListener('click', () => {
-        const allow = button.dataset.choice === 'allow';
-        preference(allow ? 'allow' : 'decline');
-        window['ga-disable-' + id] = !allow;
-        if (allow) startAnalytics();
-        choices.hidden = true;
-        toggle.setAttribute('aria-expanded', 'false');
+
+    panel.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && choice !== null) {
+        showPanel(false);
         toggle.focus();
-        status.textContent = allow ? 'Website analytics enabled.' : 'Website analytics disabled.';
+      }
+    });
+
+    panel.querySelectorAll('[data-consent-choice]').forEach(button => {
+      button.addEventListener('click', () => {
+        const previous = choice;
+        const openedFromFooter = panel.contains(document.activeElement) && choice !== null;
+        choice = button.dataset.consentChoice;
+        const persisted = savePreference(choice);
+        applyPreference();
+        showPanel(false);
+        const nextFocus = openedFromFooter ? toggle :
+          document.querySelector('.skip, main, h1') || toggle;
+        nextFocus.focus({ preventScroll: true });
+        status.textContent = choice === 'allow'
+          ? 'Analytics preference saved: accepted.'
+          : 'Analytics preference saved: declined.';
+        if (persisted && production && analytics && previous === 'allow' && choice === 'decline') {
+          // Unload any third-party tag code already running in this document.
+          location.reload();
+        }
       });
+    });
+
+    window.addEventListener('storage', event => {
+      if (event.key !== key && event.key !== null) return;
+      const wasActive = analytics && choice === 'allow';
+      choice = readPreference();
+      applyPreference();
+      if (wasActive && choice !== 'allow') location.reload();
+      if (!panel.hidden && choice !== null && panel.contains(document.activeElement)) {
+        toggle.focus({ preventScroll: true });
+      }
+      showPanel(choice === null);
     });
   }
 
