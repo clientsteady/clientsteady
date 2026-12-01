@@ -81,24 +81,38 @@
   const form = document.querySelector('#inquiry');
   if (form) {
     form.addEventListener('focusin', () => track('audit_form_start'), { once: true });
+    const fallback = document.querySelector('#inquiry-email-fallback');
+    fallback.addEventListener('click', () => track('audit_email_open'));
     form.addEventListener('submit', async event => {
       event.preventDefault();
       const button = form.querySelector('button[type="submit"]');
       const status = document.querySelector('#inquiry-status');
+      const fields = new FormData(form);
       button.disabled = true;
+      fallback.hidden = true;
       status.hidden = false;
       status.textContent = 'Sending your inquiry…';
       try {
         const response = await fetch('/', {
           method: 'POST',
           headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: new URLSearchParams(new FormData(form))
+          body: new URLSearchParams(fields),
+          signal: AbortSignal.timeout(12000)
         });
         if (!response.ok) throw new Error('Inquiry endpoint did not accept the submission.');
         track('audit_submit');
         location.assign(form.action);
       } catch {
-        status.textContent = 'Your inquiry could not be submitted. Please try again or email hello@clientsteady.com.';
+        const body = [
+          'Name: ' + fields.get('name'),
+          'Email: ' + fields.get('email'),
+          'Listing: ' + fields.get('listing'),
+          'Goals: ' + fields.get('notes')
+        ].join('\n');
+        fallback.href = 'mailto:hello@clientsteady.com?subject=' +
+          encodeURIComponent('Property marketing audit') + '&body=' + encodeURIComponent(body);
+        fallback.hidden = false;
+        status.textContent = 'We could not confirm your inquiry. You can try again or open an email draft below.';
         button.disabled = false;
       }
     });
