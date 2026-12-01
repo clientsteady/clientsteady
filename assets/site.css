@@ -133,3 +133,5 @@ footer{padding-block:50px}
 .hero :focus-visible,#pricing .featured :focus-visible{outline-color:#ffce89}
 @media(max-width:880px){header nav{gap:6px 14px}#pricing .cards .card{padding:22px 16px}.hero{min-height:650px}.hero h1{font-size:clamp(48px,8vw,80px)}}
 @media(max-width:660px){header{padding-block:18px}header nav{margin-top:10px;gap:0 14px}header nav>a:last-child{padding-inline:10px}.hero{min-height:670px;padding-top:70px;padding-bottom:70px}.hero:before{background:linear-gradient(0deg,rgba(15,19,16,.96),rgba(15,19,16,.75) 55%,rgba(15,19,16,.18))}.hero .art img{object-position:58% center}.hero h1{font-size:clamp(48px,12vw,72px)}.hero .art figcaption{font-size:9px}#pricing .cards .card{border-right:0;border-bottom:1px solid var(--line);padding:28px}.portfolio .post{min-height:260px}}
+
+/* Refresh independent deploy preview after retargeting PR to main. */
