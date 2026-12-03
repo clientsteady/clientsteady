@@ -1,7 +1,7 @@
 (() => {
   const production = ['clientsteady.com', 'www.clientsteady.com'].includes(location.hostname);
   const id = 'G-48BKH9YFZB';
-  const key = 'clientsteady-analytics';
+  const key = 'clientsteady-analytics-v2';
   const toggle = document.querySelector('[data-analytics-toggle]');
   const disableKey = 'ga-disable-' + id;
   let analytics = false;
@@ -26,6 +26,16 @@
     }
   }
 
+  function campaignQuery() {
+    const params = new URLSearchParams(location.search);
+    const allowed = new URLSearchParams();
+    for (const key of ['utm_source', 'utm_medium', 'utm_campaign']) {
+      const value = params.get(key);
+      if (value && /^[a-zA-Z0-9_-]{1,100}$/.test(value)) allowed.set(key, value);
+    }
+    return allowed.size ? '?' + allowed.toString() : '';
+  }
+
   function startAnalytics() {
     if (analytics || !production) return;
     analytics = true;
@@ -33,7 +43,7 @@
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date());
     window.gtag('config', id, {
-      page_location: location.origin + location.pathname,
+      page_location: location.origin + location.pathname + campaignQuery(),
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
@@ -42,6 +52,15 @@
     script.async = true;
     script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
     document.head.append(script);
+
+    window._hsq = window._hsq || [];
+    window._hsq.push(['doNotTrack', { track: true }]);
+    const hubspot = document.createElement('script');
+    hubspot.id = 'hs-script-loader';
+    hubspot.async = true;
+    hubspot.defer = true;
+    hubspot.src = 'https://js-na2.hs-scripts.com/247030634.js';
+    document.head.append(hubspot);
 
     const event = document.body.dataset.pageEvent;
     if (event) track(event);
@@ -52,6 +71,12 @@
 
   function applyPreference() {
     window[disableKey] = choice !== 'allow' || !production;
+    if (production && choice !== 'allow' && analytics) {
+      window._hsq = window._hsq || [];
+      window._hsq.push(['doNotTrack']);
+      window._hsp = window._hsp || [];
+      window._hsp.push(['revokeCookieConsent']);
+    }
     if (!window[disableKey]) startAnalytics();
   }
 
@@ -65,7 +90,7 @@
     panel.innerHTML = `
       <div>
         <h2 id="analytics-consent-title" tabindex="-1">We use cookies</h2>
-        <p>We use Google Analytics cookies to understand how visitors use ClientSteady and improve our website. You can accept or reject optional cookies. Change your choice anytime in Analytics preferences.</p>
+        <p>We use Google Analytics and HubSpot cookies to understand how visitors use ClientSteady and improve our website. You can accept or reject optional cookies. Change your choice anytime in Analytics preferences.</p>
       </div>
       <div class="analytics-consent-actions">
         <button type="button" data-consent-choice="allow">Accept all</button>
