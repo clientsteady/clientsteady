@@ -29,7 +29,7 @@
   function campaignQuery() {
     const params = new URLSearchParams(location.search);
     const allowed = new URLSearchParams();
-    for (const key of ['utm_source', 'utm_medium', 'utm_campaign']) {
+    for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']) {
       const value = params.get(key);
       if (value && /^[a-zA-Z0-9_-]{1,100}$/.test(value)) allowed.set(key, value);
     }
