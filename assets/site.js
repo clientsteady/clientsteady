@@ -175,6 +175,28 @@
   }
   const form = document.querySelector('#inquiry');
   if (form) {
+    const listing = form.querySelector('#listing');
+    // Normalize before native URL validation, including paste and keyboard submit.
+    listing.type = 'text';
+    function normalizeListing() {
+      const raw = listing.value.trim();
+      listing.setCustomValidity('');
+      if (!raw) return;
+      try {
+        if (/\s/.test(raw)) throw new Error('Whitespace');
+        const url = new URL(/^https?:\/\//i.test(raw) ? raw : 'https://' + raw);
+        if (!['http:', 'https:'].includes(url.protocol) ||
+            !url.hostname.includes('.') || url.username || url.password ||
+            !/^[a-z0-9.-]+$/i.test(url.hostname) ||
+            /(^|\.)-|-(\.|$)|\.\./.test(url.hostname) ||
+            !/\.[a-z]{2,}$/i.test(url.hostname)) throw new Error('Invalid address');
+        listing.value = url.href;
+      } catch {
+        listing.setCustomValidity('Enter a valid listing or website address, such as vrbo.com/123456.');
+      }
+    }
+    listing.addEventListener('input', () => listing.setCustomValidity(''));
+    listing.addEventListener('blur', normalizeListing);
     form.addEventListener('focusin', () => track('audit_form_start'), { once: true });
     const fallback = document.querySelector('#inquiry-email-fallback');
     fallback.addEventListener('click', () => track('audit_email_open'));
@@ -182,6 +204,8 @@
       event.preventDefault();
       const button = form.querySelector('button[type="submit"]');
       const status = document.querySelector('#inquiry-status');
+      normalizeListing();
+      if (!listing.reportValidity()) return;
       const fields = new FormData(form);
       button.disabled = true;
       fallback.hidden = true;
