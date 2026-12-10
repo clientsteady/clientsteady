@@ -117,8 +117,8 @@
 </section>
 <section id="audit" class="sand split">
 <div>
-<h2>Find Your Property’s Marketing Opportunities</h2>
-<p>Request a complimentary review of your listing, digital presence and potential marketing priorities. No obligation.</p>
+<h2>Let’s Talk About Your Marketing</h2>
+<p>Have a question about our services, pricing or your marketing? Get in touch or request a complimentary marketing assessment. No obligation.</p>
 <p>Or email <a href="mailto:hello@clientsteady.com">hello@clientsteady.com</a>.</p>
 </div>
 <form id="inquiry" name="rental-inquiry" method="post" action="/inquiry-received.html" data-netlify="true" netlify-honeypot="bot-field">
@@ -131,14 +131,14 @@
 <input id="name" name="name" required autocomplete="name" maxlength="100">
 <label for="email">Email</label>
 <input id="email" name="email" type="email" required autocomplete="email" maxlength="254">
-<label for="listing">Property listing or website URL</label>
-<input id="listing" name="listing" type="url" inputmode="url" placeholder="e.g. airbnb.com/rooms/123456" aria-describedby="listing-help" required maxlength="2048">
+<label for="listing">Property listing or website URL (optional)</label>
+<input id="listing" name="listing" type="url" inputmode="url" placeholder="e.g. airbnb.com/rooms/123456" aria-describedby="listing-help" maxlength="2048">
 <small id="listing-help">Enter your rental listing or business website. You can leave off https://.</small>
-<label for="notes">What would you like to improve? (optional)</label>
-<textarea id="notes" name="notes" rows="3" maxlength="2000">
+<label for="notes">How can we help?</label>
+<textarea id="notes" name="notes" rows="3" required maxlength="2000">
 </textarea>
 <p>
-<button class="button" type="submit">Request my free audit</button>
+<button class="button" type="submit">Send Inquiry</button>
 </p>
 <p id="inquiry-status" role="status" hidden></p>
 <a id="inquiry-email-fallback" href="mailto:hello@clientsteady.com" hidden>Open an email draft with my inquiry</a>
