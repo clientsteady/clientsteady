@@ -131,8 +131,9 @@
 <input id="name" name="name" required autocomplete="name" maxlength="100">
 <label for="email">Email</label>
 <input id="email" name="email" type="email" required autocomplete="email" maxlength="254">
-<label for="listing">Property listing URL</label>
-<input id="listing" name="listing" type="url" inputmode="url" pattern="https?://.+" title="Enter a URL starting with https:// or http://" required maxlength="2048">
+<label for="listing">Property listing or website URL</label>
+<input id="listing" name="listing" type="url" inputmode="url" placeholder="e.g. airbnb.com/rooms/123456" aria-describedby="listing-help" required maxlength="2048">
+<small id="listing-help">Enter your rental listing or business website. You can leave off https://.</small>
 <label for="notes">What would you like to improve? (optional)</label>
 <textarea id="notes" name="notes" rows="3" maxlength="2000">
 </textarea>
