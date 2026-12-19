@@ -1,16 +1,19 @@
 """Build the ClientSteady content approval page from social/schedule.json.
-Usage: python3 build_page.py <path to social folder> <out dir> "<client name>" "<approve-by YYYY-MM-DD>"
+Usage: python3 build_page.py <path to social folder> <out dir> "<client name>" "<approve-by YYYY-MM-DD>" [first date YYYY-MM-DD]
 """
 import json, os, re, shutil, sys
 from pathlib import Path
 src, out = Path(sys.argv[1]), Path(sys.argv[2])
 client = sys.argv[3] if len(sys.argv) > 3 else "ClientSteady"
 due = sys.argv[4] if len(sys.argv) > 4 else ""
+first = sys.argv[5] if len(sys.argv) > 5 else ""
 (out / "media").mkdir(parents=True, exist_ok=True)
 d = json.load(open(src / "schedule.json"))
 files = sorted(os.listdir(src))
 posts = []
 for p in d["posts"]:
+    if first and p["date"] < first:
+        continue
     media = []
     for url in p["media"]:
         name = url.rsplit("/", 1)[-1]
