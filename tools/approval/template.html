@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content approval</title>
+<meta name="claude:search" content="A social media content approval board for a brand account, laid out like an agency client review portal. Each scheduled post shows its image, carousel or video in a phone-style preview with the Instagram, Facebook and LinkedIn captions, and the reviewer approves it or requests changes with a note. Includes a day-by-day calendar, an Instagram grid preview and approval progress.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141814);--panel:light-dark(#f6f4ef,#1d221d);--ink:light-dark(#262d26,#ecebe6);--mute:light-dark(#6e6a60,#a9a69c);
+--line:light-dark(#e3ded3,#2f352f);--deep:#262d26;--brz:#91703d;--ok:#3f6b4a;--okbg:light-dark(#e4eee6,#22362a);--chg:#b4532a;--chgbg:light-dark(#f8e6dc,#3a2418);--pend:light-dark(#efe9dc,#2a2e28)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+button,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:0 16px;font-weight:500}
+button:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--brz);outline-offset:2px}
+header{background:var(--deep);color:#f8f5ee}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;flex-wrap:wrap}
+.mark{font-weight:500;font-size:19px}.mark b{color:#c9a46a}
+.top small{color:#cfcabd;font-size:14px}
+.hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;padding:18px 0 30px;align-items:end}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:300;letter-spacing:-1px;margin:0 0 10px}
+.hero p{margin:0;color:#d9d3c6;max-width:60ch}
+.due{display:inline-block;margin-top:14px;background:#c9a46a;color:#262d26;font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px}
+.prog{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:18px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.nums div{font-size:13px;color:#cfcabd}.nums strong{display:block;font-size:32px;font-weight:300;color:#fff;line-height:1.1}
+.bar{display:flex;height:10px;border-radius:99px;overflow:hidden;background:rgba(255,255,255,.12)}
+.bar i{display:block;height:100%}
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tools .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:10px 20px}
+.seg{display:flex;background:var(--panel);border-radius:12px;padding:4px;gap:4px;flex-wrap:wrap}
+.seg button{border:0;background:transparent;min-height:38px;padding:0 12px;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--bg);box-shadow:0 1px 3px rgba(0,0,0,.12);font-weight:600}
+.spacer{flex:1}
+.primary{background:var(--deep);color:#f8f5ee;border-color:var(--deep)}
+:root[data-theme=dark] .primary{background:#f8f5ee;color:#262d26}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .primary{background:#f8f5ee;color:#262d26}}
+main{padding:20px 0 60px}
+.note{font-size:13px;color:var(--mute);margin:0 0 14px}
+.day{margin:26px 0 8px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.day h2{font-size:22px;font-weight:600;margin:0}.day span{color:var(--mute);font-size:14px}
+.post{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:24px;border:1px solid var(--line);border-radius:18px;padding:18px;margin:12px 0;background:var(--bg)}
+.post[data-s=approved]{border-color:var(--ok)}.post[data-s=changes]{border-color:var(--chg)}
+.phone{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg)}
+.ph{display:flex;align-items:center;gap:10px;padding:10px 12px;font-size:14px;font-weight:600}
+.av{width:30px;height:30px;border-radius:50%;background:var(--deep);color:#c9a46a;display:grid;place-items:center;font-size:14px;font-weight:700}
+.ph em{font-style:normal;font-weight:400;color:var(--mute);margin-left:auto;font-size:12px}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:#000;aspect-ratio:4/5}
+.slides>*{flex:0 0 100%;scroll-snap-align:start;width:100%;height:100%;object-fit:contain;display:block}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:6px 8px;font-size:13px;color:var(--mute)}
+.nav button{min-height:36px;padding:0 12px;font-size:13px}
+.info{display:flex;flex-direction:column;gap:12px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px}
+.chip{background:var(--panel);border-radius:99px;padding:4px 10px;color:var(--mute)}
+.st{border-radius:99px;padding:4px 10px;font-weight:600}
+.st.pending{background:var(--pend)}.st.approved{background:var(--okbg);color:var(--ok)}.st.changes{background:var(--chgbg);color:var(--chg)}
+:root[data-theme=dark] .st.approved{color:#9fd0ab}:root[data-theme=dark] .st.changes{color:#f0a37f}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line)}
+.tabs button{border:0;border-bottom:2px solid transparent;border-radius:0;background:none;min-height:40px;padding:0 10px;font-size:14px;color:var(--mute)}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--brz);font-weight:600}
+.cap{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;margin:0}
+.fc{font-size:13px;color:var(--mute);margin:6px 0 0;overflow-wrap:anywhere}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.acts .ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.acts .chg{border-color:var(--chg);color:var(--chg)}
+textarea{width:100%;min-height:84px;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);font-size:16px}
+.who{font-size:13px;color:var(--mute)}
+.fb{background:var(--chgbg);border-radius:10px;padding:10px 12px;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;max-width:620px;margin:0 auto}
+.grid button{padding:0;border:0;border-radius:0;position:relative;aspect-ratio:4/5;overflow:hidden;background:#000;min-height:0}
+.grid img,.grid video{width:100%;height:100%;object-fit:cover;display:block}
+.grid b{position:absolute;top:6px;right:6px;width:14px;height:14px;border-radius:50%;border:2px solid #fff}
+.grid i{position:absolute;bottom:6px;left:6px;color:#fff;font-style:normal;font-size:12px;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:6px}
+.legend{display:flex;gap:16px;justify-content:center;font-size:13px;color:var(--mute);margin:12px 0}
+.empty{padding:40px;text-align:center;color:var(--mute)}
+dialog{border:0;border-radius:16px;padding:22px;max-width:420px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog .acts{margin-top:16px;justify-content:flex-end}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding:20px 0 40px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.post{grid-template-columns:minmax(0,1fr);padding:14px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="top"><div class="mark">ClientSteady<b>.</b></div><small id="acct">Content approval</small></div>
+  <div class="hero">
+   <div>
+    <h1 id="h1">Content for review</h1>
+    <p>Review each post as it will appear, then approve it or request changes with a note.</p>
+    <span class="due" id="due" hidden></span>
+   </div>
+   <div class="prog" aria-live="polite">
+    <div class="nums"><div><strong id="nA">0</strong>Approved</div><div><strong id="nC">0</strong>Changes requested</div><div><strong id="nP">0</strong>To review</div></div>
+    <div class="bar"><i id="bA" style="background:#6fae7f"></i><i id="bC" style="background:#e0875c"></i></div>
+   </div>
+  </div>
+ </div>
+</header>
+<div class="tools"><div class="wrap">
+ <div class="seg" role="group" aria-label="View"><button id="vCal" aria-pressed="true">Calendar</button><button id="vGrid" aria-pressed="false">Instagram grid</button></div>
+ <div class="seg" role="group" aria-label="Show" id="fSt"></div>
+ <div class="seg" role="group" aria-label="Channel" id="fCh"></div>
+ <span class="spacer"></span>
+ <button class="primary" id="all">Approve all to review</button>
+</div></div>
+<main><div class="wrap">
+ <p class="note" id="store">Connecting to saved approvals…</p>
+ <div id="view"></div>
+</div></main>
+<footer><div class="wrap">Times are Central. Instagram hashtags post as the first comment. Labels such as Demo property, Simulated data and Illustration appear on the graphics themselves.</div></footer>
+<dialog id="dlg"><p id="dlgT" style="margin:0"></p><div class="acts"><button id="dlgNo">Cancel</button><button class="primary" id="dlgYes">Approve</button></div></dialog>
+<script>
+{
+const D = __DATA__;
+const $ = i => document.getElementById(i);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SLOT = {morning:'8:22 AM', evening:'6:22 PM'};
+const FMT = {image:'Image', carousel:'Carousel', video:'Reel', document:'Document'};
+const day = s => new Date(s + 'T12:00:00');
+const fmtDay = s => day(s).toLocaleDateString('en-US', {weekday:'long', month:'long', day:'numeric'});
+const short = s => day(s).toLocaleDateString('en-US', {month:'short', day:'numeric'});
+const posts = D.posts.slice().sort((a,b) => (a.date+(a.slot==='morning'?0:1)+(a.channel==='linkedin'?1:0)).localeCompare(b.date+(b.slot==='morning'?0:1)+(b.channel==='linkedin'?1:0)));
+const S = {}; // id -> {status,note,name,at}
+let view = location.hash === '#grid' ? 'grid' : 'cal', fst = 'all', fch = 'all', db = null, me = '', local = false, U = null;
+const NAMES = {};
+const open = {}, tab = {};
+
+$('acct').textContent = 'Content approval · ' + D.client;
+$('h1').textContent = D.client + ' content, ' + short(posts[0].date) + ' – ' + short(posts[posts.length-1].date);
+if (D.due) { $('due').hidden = false; $('due').textContent = 'Please review by ' + fmtDay(D.due); }
+
+const stOf = id => S[id]?.status || 'pending';
+const label = {pending:'To review', approved:'Approved', changes:'Changes requested'};
+
+function seg(el, opts, cur, set) {
+  el.innerHTML = opts.map(([k,t]) => `<button data-k="${k}" aria-pressed="${k===cur}">${t}</button>`).join('');
+  el.onclick = e => { const b = e.target.closest('button'); if (b) { set(b.dataset.k); render(); } };
+}
+function controls() {
+  seg($('fSt'), [['all','All'],['pending','To review'],['approved','Approved'],['changes','Changes']], fst, k => fst = k);
+  seg($('fCh'), [['all','All channels'],['igfb','IG + FB'],['linkedin','LinkedIn']], fch, k => fch = k);
+  $('vCal').setAttribute('aria-pressed', view==='cal'); $('vGrid').setAttribute('aria-pressed', view==='grid');
+}
+const shown = () => posts.filter(p => (fst==='all' || stOf(p.id)===fst) && (fch==='all' || p.channel===fch));
+
+function progress() {
+  const n = {approved:0, changes:0, pending:0}; posts.forEach(p => n[stOf(p.id)]++);
+  $('nA').textContent = n.approved; $('nC').textContent = n.changes; $('nP').textContent = n.pending;
+  $('bA').style.width = (100*n.approved/posts.length) + '%'; $('bC').style.width = (100*n.changes/posts.length) + '%';
+  $('all').disabled = !n.pending;
+}
+
+function media(p) {
+  const m = p.media.map((src,i) => /\.mp4$/.test(src)
+    ? `<video src="${esc(src)}" controls playsinline preload="metadata" aria-label="Reel"></video>`
+    : `<img src="${esc(src)}" alt="Slide ${i+1} of ${p.id}" loading="lazy">`).join('');
+  const nav = p.media.length > 1 ? `<div class="nav"><button data-a="prev" aria-label="Previous slide">‹</button><span data-c>1 / ${p.media.length}</span><button data-a="next" aria-label="Next slide">›</button></div>` : '';
+  return `<div class="phone"><div class="ph"><span class="av">C</span>clientsteady<em>${p.channel==='linkedin'?'LinkedIn':'Instagram · Facebook'}</em></div><div class="slides" tabindex="0">${m}</div>${nav}</div>`;
+}
+function captions(p) {
+  const t = p.channel==='linkedin' ? [['li','LinkedIn']] : [['ig','Instagram'],['fb','Facebook']];
+  const cur = tab[p.id] || t[0][0];
+  const body = cur==='ig' ? `<p class="cap">${esc(p.ig)}</p>${p.fc?`<p class="fc">First comment: ${esc(p.fc)}</p>`:''}`
+    : cur==='fb' ? `<p class="cap">${esc(p.fb)}</p>` : `${p.title?`<p class="fc">Document title: ${esc(p.title)}</p>`:''}<p class="cap">${esc(p.li)}</p>`;
+  return `<div class="tabs" role="tablist">${t.map(([k,n])=>`<button role="tab" data-tab="${k}" aria-selected="${k===cur}">${n}</button>`).join('')}</div>${body}`;
+}
+function card(p) {
+  const s = stOf(p.id), r = S[p.id] || {};
+  const who = r.at ? `<span class="who">${esc(label[s])}${r.by&&NAMES[r.by]?' by '+esc(NAMES[r.by]):''} · ${new Date(r.at).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}</span>` : '';
+  const fbk = s==='changes' && r.note && !open[p.id] ? `<div class="fb">${esc(r.note)}</div>` : '';
+  const form = open[p.id] ? `<label for="n-${esc(p.id)}" class="who">What should change?</label><textarea id="n-${esc(p.id)}" data-note>${esc(r.note||'')}</textarea><div class="acts"><button data-a="cancel">Cancel</button><button class="primary" data-a="send">Send feedback</button></div>` : '';
+  const acts = open[p.id] ? '' : `<div class="acts">${s!=='approved'?'<button class="ok" data-a="approve">Approve</button>':''}<button class="chg" data-a="change">${s==='changes'?'Edit feedback':'Request changes'}</button>${s!=='pending'?'<button data-a="reset">Undo</button>':''}</div>`;
+  return `<article class="post" id="p-${esc(p.id)}" data-id="${esc(p.id)}" data-s="${s}">${media(p)}<div class="info">
+    <div class="meta"><span class="st ${s}">${label[s]}</span><span class="chip">${SLOT[p.slot]}</span><span class="chip">${FMT[p.format]||esc(p.format)}</span><span class="chip">${p.platforms.map(x=>({instagram:'Instagram',facebook:'Facebook',linkedin:'LinkedIn'}[x]||x)).join(' + ')}</span></div>
+    ${captions(p)}${fbk}${form}${acts}${who}</div></article>`;
+}
+function calendar() {
+  const list = shown(); if (!list.length) return '<div class="empty">No posts match this filter.</div>';
+  let h = '', last = '';
+  list.forEach(p => { if (p.date !== last) { last = p.date; const n = list.filter(x=>x.date===p.date).length; h += `<div class="day"><h2>${fmtDay(p.date)}</h2><span>${n} post${n>1?'s':''}</span></div>`; } h += card(p); });
+  return h;
+}
+function grid() {
+  const ig = posts.filter(p => p.platforms.includes('instagram')).slice().reverse();
+  const col = {pending:'#bdb6a6', approved:'#6fae7f', changes:'#e0875c'};
+  return `<p class="note" style="text-align:center">How the Instagram profile will look once these posts are live, newest first. Tap a post to review it.</p>
+  <div class="legend"><span>● To review</span><span style="color:#6fae7f">● Approved</span><span style="color:#e0875c">● Changes</span></div>
+  <div class="grid">${ig.map(p => { const m = p.media[0], v = /\.mp4$/.test(m);
+    return `<button data-go="${esc(p.id)}" aria-label="${esc(p.id)}, ${short(p.date)} ${SLOT[p.slot]}, ${label[stOf(p.id)]}">${v?`<video src="${esc(m)}" muted preload="metadata"></video>`:`<img src="${esc(m)}" alt="" loading="lazy">`}<b style="background:${col[stOf(p.id)]}"></b><i>${short(p.date)}${v?' · Reel':p.media.length>1?' · '+p.media.length:''}</i></button>`; }).join('')}</div>`;
+}
+function render() {
+  controls(); progress();
+  $('view').innerHTML = view==='grid' ? grid() : calendar();
+}
+function patchCard(id) {
+  const el = $('p-' + id), p = posts.find(x=>x.id===id); progress();
+  if (!el || !p) return;
+  if (fst !== 'all' && stOf(id) !== fst && !open[id]) { render(); return; }
+  const keep = el.querySelector('.slides')?.scrollLeft || 0;
+  el.outerHTML = card(p);
+  const s = $('p-'+id)?.querySelector('.slides'); if (s) s.scrollLeft = keep;
+}
+
+async function save(id, rec) {
+  S[id] = rec; patchCard(id);
+  if (db) { try { await db.doc('approvals/' + id).set(rec); } catch (e) { $('store').textContent = 'Could not save that change: ' + (e?.message || 'please try again.'); } }
+  else { try { localStorage.setItem('cs-approvals', JSON.stringify(S)); } catch {} }
+}
+const rec = (status, note='') => ({status, note, by: me, at: Date.now()});
+async function names() { if (!U) return; const ids = [...new Set(Object.values(S).map(r=>r.by).filter(Boolean))].filter(i=>!(i in NAMES)); if (!ids.length) return; try { const ps = await U.profiles(ids); ids.forEach(i => NAMES[i] = ps?.[i]?.name || ''); if (!document.activeElement?.matches?.('textarea')) render(); } catch {} }
+
+$('view').addEventListener('click', e => {
+  const go = e.target.closest('[data-go]');
+  if (go) { view = 'cal'; fst = 'all'; fch = 'all'; history.replaceState(null,'','#calendar'); render(); $('p-'+go.dataset.go)?.scrollIntoView({block:'start'}); return; }
+  const art = e.target.closest('.post'); if (!art) return; const id = art.dataset.id;
+  const t = e.target.closest('[data-tab]'); if (t) { tab[id] = t.dataset.tab; patchCard(id); return; }
+  const b = e.target.closest('[data-a]'); if (!b) return;
+  const a = b.dataset.a, sl = art.querySelector('.slides');
+  if (a==='prev' || a==='next') { sl.scrollBy({left:(a==='next'?1:-1)*sl.clientWidth, behavior:'smooth'}); return; }
+  if (a==='approve') save(id, rec('approved'));
+  if (a==='reset') save(id, rec('pending'));
+  if (a==='change') { open[id] = true; patchCard(id); $('n-'+id)?.focus(); }
+  if (a==='cancel') { open[id] = false; patchCard(id); }
+  if (a==='send') { const v = art.querySelector('[data-note]').value.trim(); if (!v) { art.querySelector('[data-note]').focus(); return; } open[id] = false; save(id, rec('changes', v)); }
+});
+$('view').addEventListener('scroll', e => {
+  const s = e.target; if (!s.classList?.contains('slides')) return;
+  const c = s.parentElement.querySelector('[data-c]'); if (c) c.textContent = (Math.round(s.scrollLeft/s.clientWidth)+1) + ' / ' + s.children.length;
+}, true);
+$('view').addEventListener('keydown', e => {
+  if (!e.target.classList?.contains('slides')) return;
+  if (e.key==='ArrowRight'||e.key==='ArrowLeft') { e.preventDefault(); e.target.scrollBy({left:(e.key==='ArrowRight'?1:-1)*e.target.clientWidth, behavior:'smooth'}); }
+});
+$('vCal').onclick = () => { view='cal'; history.replaceState(null,'','#calendar'); render(); };
+$('vGrid').onclick = () => { view='grid'; history.replaceState(null,'','#grid'); render(); };
+addEventListener('hashchange', () => { view = location.hash==='#grid'?'grid':'cal'; render(); });
+$('all').onclick = () => { const n = posts.filter(p=>stOf(p.id)==='pending').length; $('dlgT').textContent = `Approve all ${n} posts still waiting for review? Posts with requested changes stay as they are.`; $('dlg').showModal(); };
+$('dlgNo').onclick = () => $('dlg').close();
+$('dlgYes').onclick = async () => { $('dlg').close(); for (const p of posts) if (stOf(p.id)==='pending') await save(p.id, rec('approved')); };
+addEventListener('claude:export', e => e.detail.setRows('#view', posts.map(p => ({Date:p.date, Time:SLOT[p.slot], Post:p.id, Format:FMT[p.format]||p.format, Platforms:p.platforms.join(', '), Status:label[stOf(p.id)], Feedback:S[p.id]?.note||'', 'Instagram caption':p.ig, 'Facebook message':p.fb, 'LinkedIn text':p.li}))));
+
+render();
+
+const timer = setTimeout(() => { if (!db) useLocal('Saved approvals could not be reached, so changes are kept in this browser for now.'); }, 10000);
+function useLocal(msg) { local = true; try { Object.assign(S, JSON.parse(localStorage.getItem('cs-approvals')||'{}')); } catch {} $('store').textContent = msg; render(); }
+(async () => {
+  try {
+    U = await window.claude?.use?.('user');
+    if (U) { try { me = (await U.id()) || ''; } catch {} }
+    const d = await window.claude?.use?.('db');
+    if (!d) { clearTimeout(timer); useLocal('Sign in to save approvals for everyone. Changes are kept in this browser for now.'); return; }
+    db = d;
+    db.collection('approvals').onSnapshot(snap => {
+      clearTimeout(timer);
+      $('store').textContent = 'Approvals save automatically and are shared with everyone who opens this page.';
+      const seen = new Set();
+      snap.docs.forEach(s => { seen.add(s.id); S[s.id] = {...s.data()}; });
+      Object.keys(S).forEach(k => { if (!seen.has(k)) delete S[k]; });
+      const focused = document.activeElement?.matches?.('textarea');
+      if (focused) progress(); else render();
+      names();
+    }, err => { clearTimeout(timer); useLocal('Saved approvals could not be loaded, so changes are kept in this browser for now.'); });
+  } catch { clearTimeout(timer); useLocal('Changes are kept in this browser for now.'); }
+})();
+}
+</script>
+</body>
+</html>
