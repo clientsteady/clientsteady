@@ -31,7 +31,7 @@ for p in d["posts"]:
         "media": ["media/" + m for m in media],
         "ig": p.get("instagram_caption", ""), "fc": p.get("instagram_first_comment", ""),
         "fb": p.get("facebook_message", ""), "li": p.get("linkedin_text", ""),
-        "title": p.get("document_title", ""),
+        "title": p.get("document_title", ""), "hold": bool(p.get("hold")),
     })
 data = json.dumps({"client": client, "due": due, "posts": posts}, ensure_ascii=False).replace("<", "\\u003c")
 tpl = (Path(__file__).parent / "template.html").read_text()

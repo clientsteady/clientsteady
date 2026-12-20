@@ -58,7 +58,7 @@ main{padding:20px 0 60px}
 .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px}
 .chip{background:var(--panel);border-radius:99px;padding:4px 10px;color:var(--mute)}
 .st{border-radius:99px;padding:4px 10px;font-weight:600}
-.st.pending{background:var(--pend)}.st.approved{background:var(--okbg);color:var(--ok)}.st.changes{background:var(--chgbg);color:var(--chg)}
+.st.pending{background:var(--pend)}.st.revised{background:light-dark(#e6ecf5,#1f2a3a);color:light-dark(#2f5687,#9dbbe6)}.hold{background:var(--chgbg);color:var(--chg);border-radius:99px;padding:4px 10px;font-weight:600}.rev{background:light-dark(#e6ecf5,#1f2a3a);border-radius:10px;padding:10px 12px;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.st.approved{background:var(--okbg);color:var(--ok)}.st.changes{background:var(--chgbg);color:var(--chg)}
 :root[data-theme=dark] .st.approved{color:#9fd0ab}:root[data-theme=dark] .st.changes{color:#f0a37f}
 .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line)}
 .tabs button{border:0;border-bottom:2px solid transparent;border-radius:0;background:none;min-height:40px;padding:0 10px;font-size:14px;color:var(--mute)}
@@ -93,7 +93,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding
   <div class="hero">
    <div>
     <h1 id="h1">Content for review</h1>
-    <p>Review each post as it will appear, then approve it or request changes with a note.</p>
+    <p>Review each post as it will appear, then approve it or request changes with a note. A post with changes requested is held from publishing until it has been revised; everything else publishes at its scheduled time.</p>
     <span class="due" id="due" hidden></span>
    </div>
    <div class="prog" aria-live="polite">
@@ -137,7 +137,7 @@ $('h1').textContent = D.client + ' content, ' + short(posts[0].date) + ' – ' +
 if (D.due) { $('due').hidden = false; $('due').textContent = 'Please review by ' + fmtDay(D.due); }
 
 const stOf = id => S[id]?.status || 'pending';
-const label = {pending:'To review', approved:'Approved', changes:'Changes requested'};
+const label = {pending:'To review', approved:'Approved', changes:'Changes requested', revised:'Revised, please review'};
 
 function seg(el, opts, cur, set) {
   el.innerHTML = opts.map(([k,t]) => `<button data-k="${k}" aria-pressed="${k===cur}">${t}</button>`).join('');
@@ -148,10 +148,10 @@ function controls() {
   seg($('fCh'), [['all','All channels'],['igfb','IG + FB'],['linkedin','LinkedIn']], fch, k => fch = k);
   $('vCal').setAttribute('aria-pressed', view==='cal'); $('vGrid').setAttribute('aria-pressed', view==='grid');
 }
-const shown = () => posts.filter(p => (fst==='all' || stOf(p.id)===fst) && (fch==='all' || p.channel===fch));
+const shown = () => posts.filter(p => (fst==='all' || stOf(p.id)===fst || (fst==='pending' && stOf(p.id)==='revised')) && (fch==='all' || p.channel===fch));
 
 function progress() {
-  const n = {approved:0, changes:0, pending:0}; posts.forEach(p => n[stOf(p.id)]++);
+  const n = {approved:0, changes:0, pending:0}; posts.forEach(p => { const s = stOf(p.id); n[s==='revised'?'pending':s]++; });
   $('nA').textContent = n.approved; $('nC').textContent = n.changes; $('nP').textContent = n.pending;
   $('bA').style.width = (100*n.approved/posts.length) + '%'; $('bC').style.width = (100*n.changes/posts.length) + '%';
   $('all').disabled = !n.pending;
@@ -174,11 +174,11 @@ function captions(p) {
 function card(p) {
   const s = stOf(p.id), r = S[p.id] || {};
   const who = r.at ? `<span class="who">${esc(label[s])}${r.by&&NAMES[r.by]?' by '+esc(NAMES[r.by]):''} · ${new Date(r.at).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}</span>` : '';
-  const fbk = s==='changes' && r.note && !open[p.id] ? `<div class="fb">${esc(r.note)}</div>` : '';
+  const fbk = (s==='changes' && r.note && !open[p.id] ? `<div class="fb">${esc(r.note)}</div>` : '') + (s==='revised' && r.reply ? `<div class="rev"><strong>What changed:</strong> ${esc(r.reply)}${r.note?`\nYour note: ${esc(r.note)}`:''}</div>` : '');
   const form = open[p.id] ? `<label for="n-${esc(p.id)}" class="who">What should change?</label><textarea id="n-${esc(p.id)}" data-note>${esc(r.note||'')}</textarea><div class="acts"><button data-a="cancel">Cancel</button><button class="primary" data-a="send">Send feedback</button></div>` : '';
-  const acts = open[p.id] ? '' : `<div class="acts">${s!=='approved'?'<button class="ok" data-a="approve">Approve</button>':''}<button class="chg" data-a="change">${s==='changes'?'Edit feedback':'Request changes'}</button>${s!=='pending'?'<button data-a="reset">Undo</button>':''}</div>`;
+  const acts = open[p.id] ? '' : `<div class="acts">${s!=='approved'?'<button class="ok" data-a="approve">Approve</button>':''}<button class="chg" data-a="change">${s==='changes'?'Edit feedback':'Request changes'}</button>${s==='approved'||s==='changes'?'<button data-a="reset">Undo</button>':''}</div>`;
   return `<article class="post" id="p-${esc(p.id)}" data-id="${esc(p.id)}" data-s="${s}">${media(p)}<div class="info">
-    <div class="meta"><span class="st ${s}">${label[s]}</span><span class="chip">${SLOT[p.slot]}</span><span class="chip">${FMT[p.format]||esc(p.format)}</span><span class="chip">${p.platforms.map(x=>({instagram:'Instagram',facebook:'Facebook',linkedin:'LinkedIn'}[x]||x)).join(' + ')}</span></div>
+    <div class="meta"><span class="st ${s}">${label[s]}</span>${p.hold?'<span class="hold">On hold, will not publish</span>':''}<span class="chip">${SLOT[p.slot]}</span><span class="chip">${FMT[p.format]||esc(p.format)}</span><span class="chip">${p.platforms.map(x=>({instagram:'Instagram',facebook:'Facebook',linkedin:'LinkedIn'}[x]||x)).join(' + ')}</span></div>
     ${captions(p)}${fbk}${form}${acts}${who}</div></article>`;
 }
 function calendar() {
@@ -189,7 +189,7 @@ function calendar() {
 }
 function grid() {
   const ig = posts.filter(p => p.platforms.includes('instagram')).slice().reverse();
-  const col = {pending:'#bdb6a6', approved:'#6fae7f', changes:'#e0875c'};
+  const col = {pending:'#bdb6a6', approved:'#6fae7f', changes:'#e0875c', revised:'#7d9fd0'};
   return `<p class="note" style="text-align:center">How the Instagram profile will look once these posts are live, newest first. Tap a post to review it.</p>
   <div class="legend"><span>● To review</span><span style="color:#6fae7f">● Approved</span><span style="color:#e0875c">● Changes</span></div>
   <div class="grid">${ig.map(p => { const m = p.media[0], v = /\.mp4$/.test(m);
