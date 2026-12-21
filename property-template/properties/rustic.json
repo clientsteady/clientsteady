@@ -1,0 +1,57 @@
+{
+  "demo": true,
+  "theme": "rustic",
+  "name": "Timberline Retreat",
+  "headline": "A cabin among the pines.",
+  "location": "In the woods",
+  "gallery": "A closer look at cabin life.",
+  "description": "Wake up to trees outside the window and finish the day by the stone hearth. The cabin has enough room to settle in after a walk in the woods, with a porch for coffee and a long table for dinner.",
+  "stats": {
+    "Guests": 6,
+    "Bedrooms": 3,
+    "Bathrooms": 2
+  },
+  "amenities": [
+    "Stone fireplace",
+    "Covered porch",
+    "Full kitchen",
+    "Outdoor fire pit",
+    "Reading nook",
+    "Wi-Fi"
+  ],
+  "photos": [
+    {
+      "src": "images/rustic-cabin.webp",
+      "small": "images/rustic-cabin-small.webp",
+      "smallWidth": 820,
+      "width": 1600,
+      "height": 901,
+      "alt": "A timber cabin framed by autumn woodland",
+      "caption": "The woodland cabin"
+    },
+    {
+      "src": "images/rustic-hearth.webp",
+      "small": "images/rustic-hearth-small.webp",
+      "smallWidth": 720,
+      "width": 1280,
+      "height": 853,
+      "alt": "A warm wooden living room beside a stone fireplace",
+      "caption": "By the hearth"
+    },
+    {
+      "src": "images/rustic-window.webp",
+      "small": "images/rustic-window-small.webp",
+      "smallWidth": 720,
+      "width": 1280,
+      "height": 1707,
+      "alt": "Large cabin windows looking into the forest",
+      "caption": "A view of the trees"
+    }
+  ],
+  "reviews": [],
+  "booking": "",
+  "tour": "",
+  "privacy": "",
+  "productionHost": "",
+  "ga4": ""
+}

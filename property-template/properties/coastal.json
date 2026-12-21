@@ -1,0 +1,57 @@
+{
+  "demo": true,
+  "theme": "coastal",
+  "name": "Salt & Sand Retreat",
+  "headline": "Life on the dunes.",
+  "location": "On the coast",
+  "gallery": "From the house to the shore.",
+  "description": "Follow the boardwalk over the dunes, spend the afternoon by the water, then come back to a breezy terrace. The house makes it easy for everyone to gather after a day on the beach.",
+  "stats": {
+    "Guests": 8,
+    "Bedrooms": 4,
+    "Bathrooms": 3
+  },
+  "amenities": [
+    "Beach access",
+    "Ocean-view terrace",
+    "Outdoor shower",
+    "Full kitchen",
+    "Beach gear",
+    "Wi-Fi"
+  ],
+  "photos": [
+    {
+      "src": "images/coastal-house.webp",
+      "small": "images/coastal-house-small.webp",
+      "smallWidth": 820,
+      "width": 1600,
+      "height": 1067,
+      "alt": "A white coastal house above beach dunes",
+      "caption": "The dune house"
+    },
+    {
+      "src": "images/coastal-dunes.webp",
+      "small": "images/coastal-dunes-small.webp",
+      "smallWidth": 667,
+      "width": 1200,
+      "height": 1800,
+      "alt": "A boardwalk crossing dunes beside the ocean",
+      "caption": "Beyond the dunes"
+    },
+    {
+      "src": "images/coastal-path.webp",
+      "small": "images/coastal-path-small.webp",
+      "smallWidth": 720,
+      "width": 1280,
+      "height": 1707,
+      "alt": "A wooden path framed by greenery leading to the sea",
+      "caption": "The path to the beach"
+    }
+  ],
+  "reviews": [],
+  "booking": "",
+  "tour": "",
+  "privacy": "",
+  "productionHost": "",
+  "ga4": ""
+}
