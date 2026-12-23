@@ -1,443 +1,424 @@
 {
-  "timezone": "America/Chicago",
-  "accounts": {
-    "instagram": "17841456769751270",
-    "facebook": "1603104146213336",
-    "linkedin": "144233427"
+ "timezone": "America/Chicago",
+ "accounts": {
+  "instagram": "17841456769751270",
+  "facebook": "1603104146213336",
+  "linkedin": "144233427"
+ },
+ "posts": [
+  {
+   "date": "2026-12-19",
+   "slot": "morning",
+   "id": "new_look",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/s0_new_look.jpg"
+   ],
+   "instagram_caption": "A new look for ClientSteady, and a clearer focus.\n\nWe help independent vacation rental owners give their property a brand of its own: a property website, social content and campaigns built around your open dates, with clear reporting on what's working.\n\nKeep your booking platform. No booking commissions.\n\nFree property audit: link in bio",
+   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+   "facebook_message": "A new look for ClientSteady, and a clearer focus.\n\nWe help independent vacation rental owners give their property a brand of its own: a property website, social content and campaigns built around your open dates, with clear reporting on what's working.\n\nKeep your booking platform. No booking commissions.\n\nFree property audit: https://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=new_look"
   },
-  "posts": [
-    {
-      "date": "2026-12-19",
-      "slot": "morning",
-      "id": "new_look",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "image",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/s0_new_look.jpg"
-      ],
-      "instagram_caption": "A new look for ClientSteady, and a clearer focus.\n\nWe help independent vacation rental owners give their property a brand of its own: a property website, social content and campaigns built around your open dates, with clear reporting on what's working.\n\nKeep your booking platform. No booking commissions.\n\nFree property audit: link in bio",
-      "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-      "facebook_message": "A new look for ClientSteady, and a clearer focus.\n\nWe help independent vacation rental owners give their property a brand of its own: a property website, social content and campaigns built around your open dates, with clear reporting on what's working.\n\nKeep your booking platform. No booking commissions.\n\nFree property audit: https://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=new_look"
-    },
-    {
-      "date": "2026-12-19",
-      "slot": "morning",
-      "id": "li_new_look",
-      "platforms": [
-        "linkedin"
-      ],
-      "format": "image",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/s0_new_look.jpg"
-      ],
-      "linkedin_text": "ClientSteady has a new look and a clearer focus.\n\nWe help independent vacation rental owners give their property a brand of its own: a property website, consistent social content and campaigns built around open dates, with clear reporting on what's working.\n\nYou keep your existing booking platform, and we charge no booking commissions.\n\nOwn an independent rental? Request a free property audit: https://clientsteady.com/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=content_plan&utm_content=new_look"
-    },
-    {
-      "date": "2026-12-19",
-      "slot": "evening",
-      "id": "p1",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "carousel",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/01_thumbnail_1.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/01_thumbnail_2.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/01_thumbnail_3.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/01_thumbnail_4.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/01_thumbnail_5.jpg"
-      ],
-      "instagram_caption": "Your property is more than a thumbnail in a search grid. Give it a name, a home and a story travelers remember.\n\nFree property audit: link in bio",
-      "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-      "facebook_message": "Your property is more than a thumbnail in a search grid. Give it a name, a home and a story travelers remember.\n\nFree property audit: https://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=p1"
-    },
-    {
-      "date": "2026-12-20",
-      "slot": "morning",
-      "id": "p2",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "image",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/02_open_dates.jpg"
-      ],
-      "instagram_caption": "Before you lower the rate on an open weekend, ask who travels then and what they want. Then speak to them directly.",
-      "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-      "facebook_message": "Before you lower the rate on an open weekend, ask who travels then and what they want. Then speak to them directly.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=p2"
-    },
-    {
-      "date": "2026-12-20",
-      "slot": "morning",
-      "id": "li_p1",
-      "platforms": [
-        "linkedin"
-      ],
-      "format": "document",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/01_thumbnail_linkedin.pdf"
-      ],
-      "linkedin_text": "Search any destination on a booking platform and count the listings. A remarkable property becomes one card in that grid, judged in seconds on a thumbnail and a nightly rate.\n\nThe platform is the right place to take reservations. It is a difficult place to be remembered. A brand of your own gives travelers a reason to look for your property by name.",
-      "document_title": "Your property is more than a thumbnail"
-    },
-    {
-      "date": "2026-12-20",
-      "slot": "evening",
-      "id": "n1",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "image",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_n1_three_questions.jpg"
-      ],
-      "instagram_caption": "Three questions for every open weekend. Who usually travels that week? What are they hoping for? Where will they be looking? Answer those before you touch the rate.",
-      "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-      "facebook_message": "Three questions for every open weekend. Who usually travels that week? What are they hoping for? Where will they be looking? Answer those before you touch the rate.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=n1"
-    },
-    {
-      "date": "2026-12-21",
-      "slot": "morning",
-      "id": "p4",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "carousel",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/04_website_1.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/04_website_2.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/04_website_3.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/04_website_4.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/04_website_5.jpg"
-      ],
-      "instagram_caption": "A listing shows your property. A website tells its story. Space to present every room, the area around you and the experience of staying, with reservations kept on the platform you already use.\n\nSee the demo: link in bio",
-      "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-      "facebook_message": "A listing shows your property. A website tells its story. Space to present every room, the area around you and the experience of staying, with reservations kept on the platform you already use.\n\nSee the demo: https://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=p4"
-    },
-    {
-      "date": "2026-12-21",
-      "slot": "morning",
-      "id": "li_p2",
-      "platforms": [
-        "linkedin"
-      ],
-      "format": "image",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/02_open_dates.jpg"
-      ],
-      "linkedin_text": "Most owners look at open dates and lower the rate. Consider reading them as a brief instead.\n\nWho travels that week? Couples midweek, families on school breaks, groups on long weekends? Each gap points to a guest and a message.\n\nDiscounting is one lever. Reaching the right traveler is the one most owners skip."
-    },
-    {
-      "date": "2026-12-21",
-      "slot": "evening",
-      "id": "reel3",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "video",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/reel3_stillwater_tour.mp4"
-      ],
-      "instagram_caption": "Somewhere beyond the ordinary. A short tour of what your property's own website could feel like. (Stillwater is a fictional demo property.)",
-      "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-      "facebook_message": "Somewhere beyond the ordinary. A short tour of what your property's own website could feel like. (Stillwater is a fictional demo property.)\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=reel3"
-    },
-    {
-      "date": "2026-12-22",
-      "slot": "morning",
-      "id": "f1",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "carousel",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_1.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_2.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_3.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_4.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_5.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_6.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_7.jpg"
-      ],
-      "instagram_caption": "5 things guests check before they book, and most listings miss at least two. Swipe through, then check yours.\n\nWhich one does your listing do best? Tell us in the comments.\n\nSave this for your next listing refresh. Follow ClientSteady for a new owner playbook every week.",
-      "instagram_first_comment": "#vacationrental #shorttermrental #vacationrentalowner #STRhost #airbnbhost #directbooking",
-      "facebook_message": "5 things guests check before they book, and most listings miss at least two. Swipe through, then check yours.\n\nWhich one does your listing do best? Tell us in the comments.\n\nSave this for your next listing refresh. Follow ClientSteady for a new owner playbook every week.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=f1"
-    },
-    {
-      "date": "2026-12-22",
-      "slot": "morning",
-      "id": "li_f1",
-      "platforms": [
-        "linkedin"
-      ],
-      "format": "document",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_linkedin.pdf"
-      ],
-      "linkedin_text": "Guests decide faster than most owners think. Five things they check before they book:\n\n1. The total price, not the nightly rate\n2. The newest reviews, and your replies\n3. The opening five photos\n4. Clear answers on parking, Wi-Fi, stairs and check-in\n5. Who the property suits best\n\nWhich of these does your listing handle best? Follow ClientSteady for a practical owner playbook every week.\n\nhttps://clientsteady.com/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=content_plan&utm_content=li_f1",
-      "document_title": "5 things guests check before they book"
-    },
-    {
-      "date": "2026-12-22",
-      "slot": "evening",
-      "id": "reel4",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "video",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/reel4_repeat_guests.mp4"
-      ],
-      "instagram_caption": "Your next booking may already have stayed with you. Holiday guests are next year's repeat bookings. Send a personal note when their dates open up again, and offer your open dates to past guests first. Follow for more booking tips.",
-      "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-      "facebook_message": "Your next booking may already have stayed with you. Holiday guests are next year's repeat bookings. Send a personal note when their dates open up again, and offer your open dates to past guests first.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=reel4"
-    },
-    {
-      "date": "2026-12-23",
-      "slot": "morning",
-      "id": "n4",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "image",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_n4_midweek.jpg"
-      ],
-      "instagram_caption": "Midweek gaps have their own travelers: remote workers, couples on a quiet reset, people who skip weekend crowds. Each one needs a different message.",
-      "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-      "facebook_message": "Midweek gaps have their own travelers: remote workers, couples on a quiet reset, people who skip weekend crowds. Each one needs a different message.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=n4"
-    },
-    {
-      "date": "2026-12-23",
-      "slot": "morning",
-      "id": "li_m1",
-      "platforms": [
-        "linkedin"
-      ],
-      "format": "image",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_m1_measure.jpg"
-      ],
-      "linkedin_text": "Likes and views are easy to count. They don't tell you which marketing sent travelers to your booking page.\n\nTrack the clicks from every post and ad through to your listing, compare channels on that, and put next month's effort where it worked. That's what our monthly reports cover, in plain language."
-    },
-    {
-      "date": "2026-12-23",
-      "slot": "evening",
-      "id": "reel2",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "video",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/reel2_free_audit.mp4"
-      ],
-      "instagram_caption": "A free property audit: how you show up in search, your photos, your social presence and your open dates. Request yours: link in bio",
-      "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-      "facebook_message": "A free property audit: how you show up in search, your photos, your social presence and your open dates. Request yours: https://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=reel2"
-    },
-    {
-      "date": "2026-12-24",
-      "slot": "morning",
-      "id": "f2",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "carousel",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f2_new_year_check_1.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f2_new_year_check_2.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f2_new_year_check_3.jpg"
-      ],
-      "instagram_caption": "A 10-minute listing check before the new year: a winter first photo, the season in your title, January and MLK weekend priced, a fresh check-in note, replies to every December review, and a list of guests who could return.\n\nSave this and do it before January. Follow ClientSteady for a new owner playbook every week.",
-      "instagram_first_comment": "#vacationrental #shorttermrental #vacationrentalowner #STRhost #airbnbhost #directbooking",
-      "facebook_message": "A 10-minute listing check before the new year: a winter first photo, the season in your title, January and MLK weekend priced, a fresh check-in note, replies to every December review, and a list of guests who could return.\n\nSave this and do it before January. Follow ClientSteady for a new owner playbook every week.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=f2"
-    },
-    {
-      "date": "2026-12-24",
-      "slot": "morning",
-      "id": "li_p7",
-      "platforms": [
-        "linkedin"
-      ],
-      "format": "image",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/07_report.jpg"
-      ],
-      "linkedin_text": "Marketing reports should show what happened, not promise what might.\n\nOur monthly owner report covers website sessions, clicks through to your booking listing, social reach and ad results by channel. We report referral clicks as interest, not confirmed bookings, because that is what they are.\n\nHere is a sample with simulated data."
-    },
-    {
-      "date": "2026-12-24",
-      "slot": "evening",
-      "id": "f3",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "carousel",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f3_past_guest_note_1.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f3_past_guest_note_2.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f3_past_guest_note_3.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f3_past_guest_note_4.jpg"
-      ],
-      "instagram_caption": "Your holiday guests are next year's repeat guests. Here is a three-line note you can copy: personal, specific and easy to answer. Send it only to guests who agreed to hear from you.\n\nShare this with an owner who hosted this week. Follow ClientSteady for a new owner playbook every week.",
-      "instagram_first_comment": "#vacationrental #shorttermrental #vacationrentalowner #STRhost #airbnbhost #directbooking",
-      "facebook_message": "Your holiday guests are next year's repeat guests. Here is a three-line note you can copy: personal, specific and easy to answer. Send it only to guests who agreed to hear from you.\n\nShare this with an owner who hosted this week. Follow ClientSteady for a new owner playbook every week.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=f3"
-    },
-    {
-      "date": "2026-12-25",
-      "slot": "morning",
-      "id": "h1",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "image",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_h1_holiday.jpg"
-      ],
-      "instagram_caption": "Happy holidays from ClientSteady. To every owner hosting guests this week: thank you for making someone's holiday.",
-      "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-      "facebook_message": "Happy holidays from ClientSteady. To every owner hosting guests this week: thank you for making someone's holiday.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=h1"
-    },
-    {
-      "date": "2026-12-25",
-      "slot": "morning",
-      "id": "li_h1",
-      "platforms": [
-        "linkedin"
-      ],
-      "format": "image",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_h1_holiday.jpg"
-      ],
-      "linkedin_text": "Happy holidays from ClientSteady. To every owner and host welcoming guests this week: thank you for making someone's holiday."
-    },
-    {
-      "date": "2026-12-25",
-      "slot": "evening",
-      "id": "n6",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "image",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_n6_faq.jpg"
-      ],
-      "instagram_caption": "Do I have to leave Airbnb or Vrbo? No. Reservations stay where they are. We build the brand that sends travelers there, with no booking commissions.",
-      "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-      "facebook_message": "Do I have to leave Airbnb or Vrbo? No. Reservations stay where they are. We build the brand that sends travelers there, with no booking commissions.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=n6"
-    },
-    {
-      "date": "2026-12-26",
-      "slot": "morning",
-      "id": "p10",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "carousel",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/10_photo_order_1.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/10_photo_order_2.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/10_photo_order_3.jpg"
-      ],
-      "instagram_caption": "Your first photo is your headline. Lead with the experience, then show the rooms.",
-      "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-      "facebook_message": "Your first photo is your headline. Lead with the experience, then show the rooms.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=p10"
-    },
-    {
-      "date": "2026-12-26",
-      "slot": "morning",
-      "id": "li_p4",
-      "platforms": [
-        "linkedin"
-      ],
-      "format": "document",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/04_website_linkedin.pdf"
-      ],
-      "linkedin_text": "A listing page follows a fixed template. A property website can tell your story, present every space properly, appear in search for your destination, and give past guests a place to return.\n\nReservations still happen on your existing platform. The website gives travelers a reason to choose yours. See our demo property: https://clientsteady.com/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=content_plan&utm_content=p4",
-      "document_title": "A website that tells your property's story"
-    },
-    {
-      "date": "2026-12-26",
-      "slot": "evening",
-      "id": "f4",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "carousel",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f4_open_date_order_1.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f4_open_date_order_2.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f4_open_date_order_3.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f4_open_date_order_4.jpg",
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f4_open_date_order_5.jpg"
-      ],
-      "instagram_caption": "Too many open dates? Fix them in this order: the nearest weekend, then holidays and local events, then the midweek stretch.\n\nWhich one is hardest for you to fill? Tell us below. Follow ClientSteady for a new owner playbook every week.",
-      "instagram_first_comment": "#vacationrental #shorttermrental #vacationrentalowner #STRhost #airbnbhost #directbooking",
-      "facebook_message": "Too many open dates? Fix them in this order: the nearest weekend, then holidays and local events, then the midweek stretch.\n\nWhich one is hardest for you to fill? Tell us below. Follow ClientSteady for a new owner playbook every week.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=f4"
-    },
-    {
-      "date": "2026-12-27",
-      "slot": "morning",
-      "id": "h2",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "image",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_h2_between_holidays.jpg"
-      ],
-      "instagram_caption": "The quiet week between the holidays has its own travelers: remote workers, families stretching the break, couples on a post-Christmas reset. Tell past guests first, then promote the dates. Free property audit: link in bio",
-      "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-      "facebook_message": "The quiet week between the holidays has its own travelers: remote workers, families stretching the break, couples on a post-Christmas reset. Tell past guests first, then promote the dates.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=h2"
-    },
-    {
-      "date": "2026-12-27",
-      "slot": "morning",
-      "id": "li_n5",
-      "platforms": [
-        "linkedin"
-      ],
-      "format": "image",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_n5_before_discount.jpg"
-      ],
-      "linkedin_text": "Before discounting an open week, try four things.\n\n1. Refresh your first photo for the season.\n2. Rewrite the title around who travels then.\n3. Let opted-in past guests know.\n4. Run a small, targeted ad for those exact dates.\n\nA lower rate is easy to reach for. It is rarely the only lever."
-    },
-    {
-      "date": "2026-12-27",
-      "slot": "evening",
-      "id": "p12",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "format": "image",
-      "media": [
-        "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/12_pricing.jpg"
-      ],
-      "instagram_caption": "Clear pricing, month to month, from $99 a month. No booking commissions. Details: link in bio",
-      "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-      "facebook_message": "Clear pricing, month to month, from $99 a month. No booking commissions. Details: https://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=p12"
-    }
-  ]
+  {
+   "date": "2026-12-19",
+   "slot": "morning",
+   "id": "li_new_look",
+   "platforms": [
+    "linkedin"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/s0_new_look.jpg"
+   ],
+   "linkedin_text": "ClientSteady has a new look and a clearer focus.\n\nWe help independent vacation rental owners give their property a brand of its own: a property website, consistent social content and campaigns built around open dates, with clear reporting on what's working.\n\nYou keep your existing booking platform, and we charge no booking commissions.\n\nOwn an independent rental? Request a free property audit: https://clientsteady.com/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=content_plan&utm_content=new_look"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "evening",
+   "id": "p1",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/01_thumbnail_1.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/01_thumbnail_2.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/01_thumbnail_3.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/01_thumbnail_4.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/01_thumbnail_5.jpg"
+   ],
+   "instagram_caption": "Your property is more than a thumbnail in a search grid. Give it a name, a home and a story travelers remember.\n\nFree property audit: link in bio",
+   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+   "facebook_message": "Your property is more than a thumbnail in a search grid. Give it a name, a home and a story travelers remember.\n\nFree property audit: https://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=p1"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "morning",
+   "id": "p2",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/02_open_dates.jpg"
+   ],
+   "instagram_caption": "Before you lower the rate on an open weekend, ask who travels then and what they want. Then speak to them directly.",
+   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+   "facebook_message": "Before you lower the rate on an open weekend, ask who travels then and what they want. Then speak to them directly.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=p2"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "morning",
+   "id": "li_p1",
+   "platforms": [
+    "linkedin"
+   ],
+   "format": "document",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/01_thumbnail_linkedin.pdf"
+   ],
+   "linkedin_text": "Search any destination on a booking platform and count the listings. A remarkable property becomes one card in that grid, judged in seconds on a thumbnail and a nightly rate.\n\nThe platform is the right place to take reservations. It is a difficult place to be remembered. A brand of your own gives travelers a reason to look for your property by name.",
+   "document_title": "Your property is more than a thumbnail"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "evening",
+   "id": "n1",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_n1_three_questions.jpg"
+   ],
+   "instagram_caption": "Three questions for every open weekend. Who usually travels that week? What are they hoping for? Where will they be looking? Answer those before you touch the rate.",
+   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+   "facebook_message": "Three questions for every open weekend. Who usually travels that week? What are they hoping for? Where will they be looking? Answer those before you touch the rate.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=n1"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "morning",
+   "id": "p4",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/04_website_1.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/04_website_2.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/04_website_3.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/04_website_4.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/04_website_5.jpg"
+   ],
+   "instagram_caption": "A listing shows your property. A website tells its story. Space to present every room, the area around you and the experience of staying, with reservations kept on the platform you already use.\n\nSee the demo: link in bio",
+   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+   "facebook_message": "A listing shows your property. A website tells its story. Space to present every room, the area around you and the experience of staying, with reservations kept on the platform you already use.\n\nSee the demo: https://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=p4"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "morning",
+   "id": "li_p2",
+   "platforms": [
+    "linkedin"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/02_open_dates.jpg"
+   ],
+   "linkedin_text": "Most owners look at open dates and lower the rate. Consider reading them as a brief instead.\n\nWho travels that week? Couples midweek, families on school breaks, groups on long weekends? Each gap points to a guest and a message.\n\nDiscounting is one lever. Reaching the right traveler is the one most owners skip."
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "evening",
+   "id": "reel3",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "video",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/reel3_stillwater_tour.mp4"
+   ],
+   "instagram_caption": "Somewhere beyond the ordinary. A short tour of what your property's own website could feel like. (Stillwater is a fictional demo property.)",
+   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+   "facebook_message": "Somewhere beyond the ordinary. A short tour of what your property's own website could feel like. (Stillwater is a fictional demo property.)\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=reel3"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "morning",
+   "id": "f1",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_1.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_2.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_3.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_4.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_5.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_6.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_7.jpg"
+   ],
+   "instagram_caption": "5 things guests check before they book, and most listings miss at least two. Swipe through, then check yours.\n\nWhich one does your listing do best? Tell us in the comments.\n\nSave this for your next listing refresh. Follow ClientSteady for a new owner playbook every week.",
+   "instagram_first_comment": "#vacationrental #shorttermrental #vacationrentalowner #STRhost #airbnbhost #directbooking",
+   "facebook_message": "5 things guests check before they book, and most listings miss at least two. Swipe through, then check yours.\n\nWhich one does your listing do best? Tell us in the comments.\n\nSave this for your next listing refresh. Follow ClientSteady for a new owner playbook every week.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=f1"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "morning",
+   "id": "li_f1",
+   "platforms": [
+    "linkedin"
+   ],
+   "format": "document",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f1_guest_check_linkedin.pdf"
+   ],
+   "linkedin_text": "Guests decide faster than most owners think. Five things they check before they book:\n\n1. The total price, not the nightly rate\n2. The newest reviews, and your replies\n3. The opening five photos\n4. Clear answers on parking, Wi-Fi, stairs and check-in\n5. Who the property suits best\n\nWhich of these does your listing handle best? Follow ClientSteady for a practical owner playbook every week.\n\nhttps://clientsteady.com/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=content_plan&utm_content=li_f1",
+   "document_title": "5 things guests check before they book"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "evening",
+   "id": "reel4",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "video",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/reel4_repeat_guests.mp4"
+   ],
+   "instagram_caption": "Your next booking may already have stayed with you. Holiday guests are next year's repeat bookings. Send a personal note when their dates open up again, and offer your open dates to past guests first. Follow for more booking tips.",
+   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+   "facebook_message": "Your next booking may already have stayed with you. Holiday guests are next year's repeat bookings. Send a personal note when their dates open up again, and offer your open dates to past guests first.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=reel4"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "morning",
+   "id": "n4",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_n4_midweek.jpg"
+   ],
+   "instagram_caption": "Midweek gaps have their own travelers: remote workers, couples on a quiet reset, people who skip weekend crowds. Each one needs a different message.",
+   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+   "facebook_message": "Midweek gaps have their own travelers: remote workers, couples on a quiet reset, people who skip weekend crowds. Each one needs a different message.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=n4"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "morning",
+   "id": "li_m1",
+   "platforms": [
+    "linkedin"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_m1_measure.jpg"
+   ],
+   "linkedin_text": "Likes and views are easy to count. They don't tell you which marketing sent travelers to your booking page.\n\nTrack the clicks from every post and ad through to your listing, compare channels on that, and put next month's effort where it worked. That's what our monthly reports cover, in plain language."
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "evening",
+   "id": "reel2",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "video",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/reel2_free_audit.mp4"
+   ],
+   "instagram_caption": "A free property audit: how you show up in search, your photos, your social presence and your open dates. Request yours: link in bio",
+   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+   "facebook_message": "A free property audit: how you show up in search, your photos, your social presence and your open dates. Request yours: https://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=reel2"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "morning",
+   "id": "f2",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f2_new_year_check_1.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f2_new_year_check_2.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f2_new_year_check_3.jpg"
+   ],
+   "instagram_caption": "A 10-minute listing check before the new year: a winter first photo, the season in your title, January and MLK weekend priced, a fresh check-in note, replies to every December review, and a list of guests who could return.\n\nSave this and do it before January. Follow ClientSteady for a new owner playbook every week.",
+   "instagram_first_comment": "#vacationrental #shorttermrental #vacationrentalowner #STRhost #airbnbhost #directbooking",
+   "facebook_message": "A 10-minute listing check before the new year: a winter first photo, the season in your title, January and MLK weekend priced, a fresh check-in note, replies to every December review, and a list of guests who could return.\n\nSave this and do it before January. Follow ClientSteady for a new owner playbook every week.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=f2"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "morning",
+   "id": "li_p7",
+   "platforms": [
+    "linkedin"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/07_report.jpg"
+   ],
+   "linkedin_text": "Marketing reports should show what happened, not promise what might.\n\nOur monthly owner report covers website sessions, clicks through to your booking listing, social reach and ad results by channel. We report referral clicks as interest, not confirmed bookings, because that is what they are.\n\nHere is a sample with simulated data."
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "morning",
+   "id": "h1",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_h1_holiday.jpg"
+   ],
+   "instagram_caption": "Happy holidays from ClientSteady. To every owner hosting guests this week: thank you for making someone's holiday.",
+   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+   "facebook_message": "Happy holidays from ClientSteady. To every owner hosting guests this week: thank you for making someone's holiday.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=h1"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "morning",
+   "id": "li_h1",
+   "platforms": [
+    "linkedin"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_h1_holiday.jpg"
+   ],
+   "linkedin_text": "Happy holidays from ClientSteady. To every owner and host welcoming guests this week: thank you for making someone's holiday."
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "evening",
+   "id": "n6",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_n6_faq.jpg"
+   ],
+   "instagram_caption": "Do I have to leave Airbnb or Vrbo? No. Reservations stay where they are. We build the brand that sends travelers there, with no booking commissions.",
+   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+   "facebook_message": "Do I have to leave Airbnb or Vrbo? No. Reservations stay where they are. We build the brand that sends travelers there, with no booking commissions.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=n6"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "morning",
+   "id": "p10",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/10_photo_order_1.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/10_photo_order_2.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/10_photo_order_3.jpg"
+   ],
+   "instagram_caption": "Your first photo is your headline. Lead with the experience, then show the rooms.",
+   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+   "facebook_message": "Your first photo is your headline. Lead with the experience, then show the rooms.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=p10"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "morning",
+   "id": "li_p4",
+   "platforms": [
+    "linkedin"
+   ],
+   "format": "document",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/04_website_linkedin.pdf"
+   ],
+   "linkedin_text": "A listing page follows a fixed template. A property website can tell your story, present every space properly, appear in search for your destination, and give past guests a place to return.\n\nReservations still happen on your existing platform. The website gives travelers a reason to choose yours. See our demo property: https://clientsteady.com/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=content_plan&utm_content=p4",
+   "document_title": "A website that tells your property's story"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "evening",
+   "id": "f4",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f4_open_date_order_1.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f4_open_date_order_2.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f4_open_date_order_3.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f4_open_date_order_4.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/f4_open_date_order_5.jpg"
+   ],
+   "instagram_caption": "Too many open dates? Fix them in this order: the nearest weekend, then holidays and local events, then the midweek stretch.\n\nWhich one is hardest for you to fill? Tell us below. Follow ClientSteady for a new owner playbook every week.",
+   "instagram_first_comment": "#vacationrental #shorttermrental #vacationrentalowner #STRhost #airbnbhost #directbooking",
+   "facebook_message": "Too many open dates? Fix them in this order: the nearest weekend, then holidays and local events, then the midweek stretch.\n\nWhich one is hardest for you to fill? Tell us below. Follow ClientSteady for a new owner playbook every week.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=f4"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "morning",
+   "id": "h2",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_h2_between_holidays.jpg"
+   ],
+   "instagram_caption": "The week between Christmas and New Year's is quieter for a lot of owners, but plenty of people are still traveling: families stretching the break, friends doing a late get-together, anyone who'd rather skip the New Year's Eve crowds. If you still have open nights, it's worth one fresh photo and an honest line about why your place is perfect for a slow week.\n\nFree property audit: link in bio",
+   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+   "facebook_message": "The week between Christmas and New Year's is quieter for a lot of owners, but plenty of people are still traveling: families stretching the break, friends doing a late get-together, anyone who'd rather skip the New Year's Eve crowds. If you still have open nights, it's worth one fresh photo and an honest line about why your place is perfect for a slow week.\n\nFree property audit: https://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=h2"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "morning",
+   "id": "li_n5",
+   "platforms": [
+    "linkedin"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/w1_n5_before_discount.jpg"
+   ],
+   "linkedin_text": "Before discounting an open week, try four things.\n\n1. Refresh your first photo for the season.\n2. Rewrite the title around who travels then.\n3. Let opted-in past guests know.\n4. Run a small, targeted ad for those exact dates.\n\nA lower rate is easy to reach for. It is rarely the only lever."
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "evening",
+   "id": "p12",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/12_pricing.jpg"
+   ],
+   "instagram_caption": "Clear pricing, month to month, from $99 a month. No booking commissions. Details: link in bio",
+   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+   "facebook_message": "Clear pricing, month to month, from $99 a month. No booking commissions. Details: https://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=p12"
+  }
+ ]
 }
