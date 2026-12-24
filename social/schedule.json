@@ -408,18 +408,51 @@
   {
    "date": "2026-12-27",
    "slot": "evening",
-   "id": "p12",
+   "id": "vb1",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "carousel",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/vb_views_no_bookings_1.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/vb_views_no_bookings_2.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/vb_views_no_bookings_3.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/vb_views_no_bookings_4.jpg",
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/vb_views_no_bookings_5.jpg"
+   ],
+   "instagram_caption": "Getting views but no bookings is one of the most frustrating parts of hosting, especially over the holidays. It usually isn't your place. It's often one of three small things guests notice that owners don't.\n\nSwipe through and check yours: the total price for a short stay, your minimum nights, and photos two through five.\n\nWhich one surprised you? Follow ClientSteady for a new owner tip every week.",
+   "instagram_first_comment": "#vacationrental #shorttermrental #vacationrentalowner #STRhost #airbnbhost #vrbohost",
+   "facebook_message": "Getting views but no bookings is one of the most frustrating parts of hosting, especially over the holidays. It usually isn't your place. It's often one of three small things guests notice that owners don't.\n\nSwipe through and check yours: the total price for a short stay, your minimum nights, and photos two through five.\n\nWhich one surprised you? Follow ClientSteady for a new owner tip every week.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=vb1"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "morning",
+   "id": "q1",
    "platforms": [
     "instagram",
     "facebook"
    ],
    "format": "image",
    "media": [
-    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/12_pricing.jpg"
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/q_quiet_holiday.jpg"
    ],
-   "instagram_caption": "Clear pricing, month to month, from $99 a month. No booking commissions. Details: link in bio",
-   "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
-   "facebook_message": "Clear pricing, month to month, from $99 a month. No booking commissions. Details: https://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=p12"
+   "instagram_caption": "If this holiday was quieter than you hoped, you're not alone. A lot of owners had open nights this year, and it doesn't mean your place isn't worth booking.\n\nOne thing worth doing this week while it's fresh: jot down which nights stayed empty and roughly how many views you got. That little note will be the most useful thing you have when you plan next year.\n\nAnd if you'd ever like someone to look at it with you, we're around.\n\nFollow ClientSteady for a new owner tip every week.",
+   "instagram_first_comment": "#vacationrental #shorttermrental #vacationrentalowner #STRhost #airbnbhost #vrbohost",
+   "facebook_message": "If this holiday was quieter than you hoped, you're not alone. A lot of owners had open nights this year, and it doesn't mean your place isn't worth booking.\n\nOne thing worth doing this week while it's fresh: jot down which nights stayed empty and roughly how many views you got. That little note will be the most useful thing you have when you plan next year.\n\nAnd if you'd ever like someone to look at it with you, we're around.\n\nFollow ClientSteady for a new owner tip every week.\n\nhttps://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=q1"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "morning",
+   "id": "li_q1",
+   "platforms": [
+    "linkedin"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/q_quiet_holiday.jpg"
+   ],
+   "linkedin_text": "If this holiday season was quieter than you hoped, you're not alone. Plenty of independent owners had open nights this year, and plenty of listings got views without bookings.\n\nIt rarely means the property isn't good. More often it's the total price for a short stay, a minimum-night rule that hides the listing from 2 and 3 night searches, or photos after the first one that don't carry the feeling through.\n\nWorth writing down now, while it's fresh: which nights stayed open and roughly how many views you had. That note will be worth more than any forecast when you plan next year.\n\nOwners: how did the holidays go for you?"
   }
  ]
 }

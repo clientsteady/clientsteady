@@ -1,0 +1,19 @@
+{
+ "note": "p12 (pricing) pulled from Dec 27 evening on Dec 23: JB felt hard CTAs are sensitive right after the holidays. Reschedule on or after Jan 5.",
+ "post": {
+  "date": "2026-12-27",
+  "slot": "evening",
+  "id": "p12",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "format": "image",
+  "media": [
+   "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/12_pricing.jpg"
+  ],
+  "instagram_caption": "Clear pricing, month to month, from $99 a month. No booking commissions. Details: link in bio",
+  "instagram_first_comment": "#vacationrental #shorttermrental #luxuryrental #vacationrentalowner #directbooking #STRhost",
+  "facebook_message": "Clear pricing, month to month, from $99 a month. No booking commissions. Details: https://clientsteady.com/?utm_source=facebook&utm_medium=organic_social&utm_campaign=content_plan&utm_content=p12"
+ }
+}
