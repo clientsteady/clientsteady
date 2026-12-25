@@ -280,6 +280,23 @@
    "linkedin_text": "Marketing reports should show what happened, not promise what might.\n\nOur monthly owner report covers website sessions, clicks through to your booking listing, social reach and ad results by channel. We report referral clicks as interest, not confirmed bookings, because that is what they are.\n\nHere is a sample with simulated data."
   },
   {
+   "date": "2026-12-24",
+   "slot": "evening",
+   "id": "ce1",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "format": "image",
+   "media": [
+    "https://raw.githubusercontent.com/clientsteady/clientsteady/social-assets/social/ce_christmas_eve.jpg"
+   ],
+   "instagram_caption": "Christmas Eve. Somewhere a family just found the extra blankets you left out, and someone is already texting a friend a photo of the tree.\n\nHowever tonight looks for you, hosting guests or finally taking a night off, we hope it's a good one. Merry Christmas Eve from ClientSteady.",
+   "instagram_first_comment": "#vacationrental #shorttermrental #vacationrentalowner #STRhost #christmaseve",
+   "facebook_message": "Christmas Eve. Somewhere a family just found the extra blankets you left out, and someone is already texting a friend a photo of the tree.\n\nHowever tonight looks for you, hosting guests or finally taking a night off, we hope it's a good one. Merry Christmas Eve from ClientSteady.",
+   "posted_manually": true
+  },
+  {
    "date": "2026-12-25",
    "slot": "morning",
    "id": "h1",
