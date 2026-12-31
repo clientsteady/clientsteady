@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="/favicon-32x32.png"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sample dashboard for vacation rental owners | ClientSteady</title>
+<meta name="claude:search" content="A sample monthly marketing dashboard for an owner with two vacation rentals, showing bookings by channel, the share booked direct, which posts and emails drove visits and bookings, and open nights by property. All numbers are made up.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F8F5EE;--ink:#262D26;--mut:#6E6A60;--sand:#E4D5B8;--br:#91703D;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.top{background:var(--ink);color:var(--bg);padding:36px 20px 40px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.top .wrap{padding:0}
+.who{font-size:14px;color:var(--sand);margin:0 0 10px}
+h1{font:500 clamp(30px,4.6vw,48px)/1.08 Fraunces,Georgia,serif;margin:0 0 14px;max-width:22ch}
+.take{font-size:17px;max-width:62ch;margin:0;color:#e9e4d8}
+.take b{color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin-top:28px}
+.kpi{border-top:2px solid var(--br);padding-top:10px}
+.kpi span{font-size:13px;color:var(--sand)}
+.kpi b{display:block;font:500 40px/1.1 Fraunces,Georgia,serif;margin:4px 0;font-variant-numeric:tabular-nums;color:#fff}
+.kpi small{font-size:13px;color:#cfc8b6}
+.up{color:#9fd8a8!important}
+.note{font-size:13px;color:var(--mut);margin:18px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--sand);border-radius:10px;padding:22px}
+h2{font:600 18px/1.3 Inter,sans-serif;margin:0 0 4px}
+.sub{font-size:14px;color:var(--mut);margin:0 0 16px}
+.bar{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr) auto;gap:10px;align-items:center;padding:5px 0;font-size:14px}
+.lab em{white-space:nowrap;font-style:normal;color:var(--mut);font-size:12px;margin-left:4px}
+.trk{height:14px}.trk i{display:block;height:100%;background:var(--br);border-radius:0 4px 4px 0}
+.mute .trk i{background:#c9c2b2}
+.val{font-variant-numeric:tabular-nums;font-size:13px;white-space:nowrap}
+svg{width:100%;height:auto;display:block}
+svg text{font:12px Inter,sans-serif;fill:var(--mut)}
+svg .g{stroke:#ece5d6}svg .ref{stroke:var(--mut);stroke-dasharray:3 3}svg .refl{fill:var(--ink)}
+svg .ln{fill:none;stroke:var(--br);stroke-width:2.5}svg circle{fill:var(--br)}svg .pt{fill:var(--ink);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:12px;font-weight:500;color:var(--mut);border-bottom:1px solid var(--sand);padding:6px 8px}
+td{border-bottom:1px solid #f0eadc;padding:9px 8px}.n{text-align:right;font-variant-numeric:tabular-nums}
+ol{margin:0;padding-left:1.3em}li{margin:6px 0}
+.recs{background:var(--sand);border:0}
+footer{font-size:13px;color:var(--mut);padding:26px 0 40px}
+@media(max-width:600px){.bar{grid-template-columns:1fr auto}.trk{grid-column:1/-1;order:3}table{font-size:13px}}
+@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.card{break-inside:avoid}}
+.seg{display:inline-flex;border:1px solid var(--sand);border-radius:8px;padding:2px;margin:0 0 12px}.seg button{font:500 13px Inter,sans-serif;border:0;background:none;padding:6px 12px;border-radius:6px;cursor:pointer;color:var(--mut)}.seg .on{background:var(--ink);color:#fff}
+.bar{cursor:default;border-radius:6px}.bar:hover,.bar:focus{background:#f6f1e6;outline:none}.trk i{transition:width .4s}
+svg circle{cursor:pointer}svg circle:hover,svg circle:focus{r:7;outline:none}
+th button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}th button.on{color:var(--ink);font-weight:600}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;font-size:13px;line-height:1.4;padding:8px 11px;border-radius:8px;max-width:280px;opacity:0;transition:opacity .12s;z-index:9;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+@media print{.seg,#tip{display:none}}
+</style></head><body>
+<header class="top"><div class="wrap">
+<p class="who">Example Lake Cabin &amp; Beach Condo · Monthly marketing report · February 2027</p>
+<h1>Nearly 1 in 3 February bookings came direct</h1>
+<p class="take">Your website and returning-guest code brought in <b>$4,100</b> across 5 bookings, saving about <b>$620</b> in platform fees. Before the website launched, only about 1 in 12 bookings came direct.</p>
+<div class="kpis">
+<div class="kpi"><span>Bookings</span><b>16</b><small class="up">+4 vs January</small></div>
+<div class="kpi"><span>Booking revenue</span><b>$12.4K</b><small>Both properties</small></div>
+<div class="kpi"><span>Booked direct</span><b>31%</b><small>Up from 8% in December</small></div>
+<div class="kpi"><span>Platform fees saved</span><b>$620</b><small>About 15% on direct bookings</small></div>
+</div>
+<p class="note" style="color:#bdb6a4">Sample dashboard for a vacation rental owner. Every number is made up to show the format.</p>
+</div></header>
+<main class="wrap">
+<div class="grid">
+<section class="card"><h2>Where February's bookings came from</h2><p class="sub"><span id="cmode">Revenue by channel, then number of bookings.</span> Promo codes shown beside each channel.</p><div class="seg" role="group" aria-label="Sort by"><button class="on" data-m="r">Revenue</button><button data-m="b">Bookings</button></div><div id="chbars"><div class="bar" tabindex="0" data-tip="Airbnb: 7 bookings, $5,200 (42% of revenue)" data-r="100.0" data-b="100.0" data-rv="$5,200 · 7" data-bv="7 · $5,200"><span class="lab">Airbnb</span><span class="trk"><i style="width:100.0%"></i></span><span class="val">$5,200 · 7</span></div><div class="bar" tabindex="0" data-tip="Vrbo: 4 bookings, $3,100 (25% of revenue)" data-r="59.6" data-b="57.1" data-rv="$3,100 · 4" data-bv="4 · $3,100"><span class="lab">Vrbo</span><span class="trk"><i style="width:59.6%"></i></span><span class="val">$3,100 · 4</span></div><div class="bar" tabindex="0" data-tip="Your website: 2 bookings, $1,700 (14% of revenue). Booked through your own site" data-r="32.7" data-b="28.6" data-rv="$1,700 · 2" data-bv="2 · $1,700"><span class="lab">Your website</span><span class="trk"><i style="width:32.7%"></i></span><span class="val">$1,700 · 2</span></div><div class="bar" tabindex="0" data-tip="Returning guests: 2 bookings, $1,600 (13% of revenue). Tracked with code WELCOMEBACK" data-r="30.8" data-b="28.6" data-rv="$1,600 · 2" data-bv="2 · $1,600"><span class="lab">Returning guests <em>WELCOMEBACK</em></span><span class="trk"><i style="width:30.8%"></i></span><span class="val">$1,600 · 2</span></div><div class="bar" tabindex="0" data-tip="Facebook posts: 1 booking, $800 (6% of revenue). Tracked with code FB-WINTER" data-r="15.4" data-b="14.3" data-rv="$800 · 1" data-bv="1 · $800"><span class="lab">Facebook posts <em>FB-WINTER</em></span><span class="trk"><i style="width:15.4%"></i></span><span class="val">$800 · 1</span></div></div></section>
+<section class="card"><h2>Share of bookings made direct, by month</h2><p class="sub">Your website and the returning-guest code launched in January.</p><svg viewBox="0 0 560 230" role="img" aria-label="Share of bookings made direct rises from about 5% to 31% after the website and returning-guest code launch"><line x1="44" x2="540" y1="200.0" y2="200.0" class="g"/><text x="36" y="204.0" text-anchor="end">0%</text><line x1="44" x2="540" y1="163.6" y2="163.6" class="g"/><text x="36" y="167.6" text-anchor="end">10%</text><line x1="44" x2="540" y1="127.2" y2="127.2" class="g"/><text x="36" y="131.2" text-anchor="end">20%</text><line x1="44" x2="540" y1="90.8" y2="90.8" class="g"/><text x="36" y="94.8" text-anchor="end">30%</text><line x1="44" x2="540" y1="54.4" y2="54.4" class="g"/><text x="36" y="58.4" text-anchor="end">40%</text><line x1="44" x2="540" y1="18.0" y2="18.0" class="g"/><text x="36" y="22.0" text-anchor="end">50%</text><text x="44.0" y="222" text-anchor="middle">Oct</text><text x="168.0" y="222" text-anchor="middle">Nov</text><text x="292.0" y="222" text-anchor="middle">Dec</text><text x="416.0" y="222" text-anchor="middle">Jan</text><text x="540.0" y="222" text-anchor="middle">Feb</text><line x1="354.0" x2="354.0" y1="18" y2="200" class="ref"/><text x="360.0" y="30" class="refl">Website and guest code launch</text><polyline points="44.0,181.8 168.0,178.2 292.0,170.9 416.0,119.9 540.0,86.2" class="ln"/><circle tabindex="0" data-tip="October: 5% of bookings came direct (before the website)" cx="44.0" cy="181.8" r="4.5"/><text class="pt" x="44.0" y="171.8" text-anchor="middle">5%</text><circle tabindex="0" data-tip="November: 6% of bookings came direct (before the website)" cx="168.0" cy="178.2" r="4.5"/><text class="pt" x="168.0" y="168.2" text-anchor="middle">6%</text><circle tabindex="0" data-tip="December: 8% of bookings came direct (before the website)" cx="292.0" cy="170.9" r="4.5"/><text class="pt" x="292.0" y="160.9" text-anchor="middle">8%</text><circle tabindex="0" data-tip="January: 22% of bookings came direct" cx="416.0" cy="119.9" r="4.5"/><text class="pt" x="416.0" y="109.9" text-anchor="middle">22%</text><circle tabindex="0" data-tip="February: 31% of bookings came direct" cx="540.0" cy="86.2" r="4.5"/><text class="pt" x="540.0" y="76.2" text-anchor="middle">31%</text></svg></section>
+</div>
+<div class="grid">
+<section class="card"><h2>Posts and emails this month</h2><p class="sub">Visits to your website and bookings each one brought in.</p><div style="overflow-x:auto"><table id="ctab"><thead><tr><th><button data-k="0">Post or email</button></th><th><button data-k="1">Type</button></th><th class="n"><button data-k="2">Website visits</button></th><th class="n"><button data-k="3" class="on">Bookings ▾</button></th></tr></thead><tbody><tr><td>Past-guest January email</td><td>Email</td><td class="n">41</td><td class="n">2</td></tr><tr><td>Midweek winter post</td><td>Facebook post</td><td class="n">63</td><td class="n">1</td></tr><tr><td>Lake cabin tour (Reel)</td><td>Instagram Reel</td><td class="n">88</td><td class="n">0</td></tr><tr><td>Valentine&#x27;s weekend post</td><td>Facebook post</td><td class="n">27</td><td class="n">0</td></tr></tbody></table></div></section>
+<section class="card"><h2>Open nights in the next 60 days</h2><p class="sub">Unbooked nights at each property, with the share already booked.</p><div class="bar" tabindex="0" data-tip="Lake cabin: 22 open nights in the next 60 days, 63% already booked"><span class="lab">Lake cabin</span><span class="trk"><i style="width:71.0%"></i></span><span class="val">22 · 63% booked</span></div><div class="bar" tabindex="0" data-tip="Beach condo: 31 open nights in the next 60 days, 48% already booked"><span class="lab">Beach condo</span><span class="trk"><i style="width:100.0%"></i></span><span class="val">31 · 48% booked</span></div></section>
+</div>
+<section class="card recs" style="margin-top:18px"><h2>Three recommendations for March</h2><ol>
+<li>Make another cabin tour Reel. It brought the most website visits this month. This time, put the booking link in the first line.</li>
+<li>Point the next posts at the beach condo's March weekdays. It has the most open nights in the next 60 days.</li>
+<li>Send the returning-guest email again before spring break. Two past guests booked direct from the January send.</li></ol></section>
+<footer>Sample for discussion only: every number on this page is made up to show the format. ClientSteady · <a href="https://clientsteady.com" style="color:inherit">clientsteady.com</a> · hello@clientsteady.com</footer>
+</main>
+<div id="tip" role="tooltip"></div><script>
+const tip=document.getElementById('tip');
+function show(e,el){tip.textContent=el.dataset.tip;tip.style.opacity=1;const r=el.getBoundingClientRect();let x=(e&&e.clientX)||r.left+r.width/2,y=(e&&e.clientY)||r.top;tip.style.left=Math.min(x+12,innerWidth-tip.offsetWidth-8)+'px';tip.style.top=Math.max(y-tip.offsetHeight-12,8)+'px'}
+document.querySelectorAll('[data-tip]').forEach(el=>{el.addEventListener('mousemove',e=>show(e,el));el.addEventListener('focus',()=>show(null,el));['mouseleave','blur'].forEach(t=>el.addEventListener(t,()=>tip.style.opacity=0))});
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{const m=b.dataset.m;document.querySelectorAll('.seg button').forEach(x=>x.classList.toggle('on',x===b));const box=document.getElementById('chbars');const bars=[...box.children];bars.sort((a,c)=>parseFloat(c.dataset[m])-parseFloat(a.dataset[m]));bars.forEach(x=>{box.appendChild(x);x.querySelector('i').style.width=x.dataset[m]+'%';x.querySelector('.val').textContent=x.dataset[m+'v']});document.getElementById('cmode').textContent=m==='r'?'Revenue by channel, then number of bookings.':'Bookings by channel, then revenue.'});
+const tb=document.querySelector('#ctab tbody');let sk=3,asc=false;
+document.querySelectorAll('#ctab th button').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;asc=(k===sk)?!asc:(k<2);sk=k;const rows=[...tb.rows];const v=r=>{const t=r.cells[k].textContent;return k>1?parseFloat(t.replace(/[$,]/g,'')):t};rows.sort((a,c)=>{const x=v(a),y=v(c);return (x>y?1:x<y?-1:0)*(asc?1:-1)});rows.forEach(r=>tb.appendChild(r));document.querySelectorAll('#ctab th button').forEach(x=>{x.classList.toggle('on',x===b);x.textContent=x.textContent.replace(/ [▾▴]$/,'')});b.textContent+=asc?' ▴':' ▾'});
+</script></body></html>
